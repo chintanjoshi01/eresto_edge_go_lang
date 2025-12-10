@@ -1,0 +1,104 @@
+{
+  "tab_sections": [
+    {
+      "disp_order": 1,
+      "id": 1,
+      "order_type": 1,
+      "pt_id": 0,
+      "section": "DINE-IN",
+      "tab_type": 1
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T1",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 2,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T2",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 3,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T3",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 4,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T4",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 5,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T5",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 6,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T6",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 7,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T7",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 8,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T8",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 9,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T9",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 10,
+      "order_type": 1,
+      "seating": 0,
+      "section_id": 1,
+      "tab_label": "T10",
+      "tab_status": 1,
+      "tab_type": 1
+    }
+  ]
+}

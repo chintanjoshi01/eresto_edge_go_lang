@@ -1,0 +1,10 @@
+[
+  {
+    "coupon_code": "PROMO10",
+    "coupon_name": "Promo 10%",
+    "disc": 10,
+    "disc_type": 1,
+    "id": 3,
+    "status": 1
+  }
+]

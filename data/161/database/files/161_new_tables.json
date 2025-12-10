@@ -1,0 +1,119 @@
+{
+  "tab_sections": [
+    {
+      "disp_order": 1,
+      "id": 1,
+      "order_type": 2,
+      "pt_id": 0,
+      "section": "Dine-In",
+      "tab_type": 1
+    },
+    {
+      "disp_order": 2,
+      "id": 2,
+      "order_type": 2,
+      "pt_id": 0,
+      "section": "Takeawy",
+      "tab_type": 2
+    },
+    {
+      "disp_order": 3,
+      "id": 3,
+      "order_type": 2,
+      "pt_id": 0,
+      "section": "Takeawy 2",
+      "tab_type": 1
+    },
+    {
+      "disp_order": 4,
+      "id": 4,
+      "order_type": 2,
+      "pt_id": 0,
+      "section": "Delivery",
+      "tab_type": 4
+    }
+  ],
+  "tables": [
+    {
+      "id": 9,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 2,
+      "tab_label": "Walk-In Customer",
+      "tab_status": 1,
+      "tab_type": 2
+    },
+    {
+      "id": 10,
+      "order_type": 2,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T1",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 11,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 4,
+      "tab_label": "Swiggy",
+      "tab_status": 1,
+      "tab_type": 4
+    },
+    {
+      "id": 12,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 4,
+      "tab_label": "Zomato",
+      "tab_status": 1,
+      "tab_type": 4
+    },
+    {
+      "id": 14,
+      "order_type": 2,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T2",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 15,
+      "order_type": 2,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T3",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 16,
+      "order_type": 2,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T4",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 17,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 2,
+      "tab_label": "Walk-In Customer 2",
+      "tab_status": 1,
+      "tab_type": 2
+    },
+    {
+      "id": 18,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 2,
+      "tab_label": "swiggy",
+      "tab_status": 1,
+      "tab_type": 2
+    }
+  ]
+}

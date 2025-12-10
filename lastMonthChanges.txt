@@ -1,0 +1,23 @@
+=
+Last Month CHanges
+
+===
+Eresto Lite
+===
+- Add Kitchen Tracking System
+- Change Pos Page Design & add New Dashboard Menu
+- Add New Service Performance Reports
+- Daybook Report Changes
+- Eresto Report Login time changes design and reports
+- Update Items in Veg, nonveg and None options
+- User Management Module Changes
+- User Designation Rmeove Menu and Page
+- TEST ENVIROMENT for Test login Resto changes
+- Day End Changes - skip Pending Invoice mandatory
+
+
+===
+Eresto Admin
+====
+- Add New Menu Custom Database Reapir in User Management 
+- Change Create Resto and Resto Details for new USer Changes 

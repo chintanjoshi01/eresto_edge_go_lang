@@ -1,0 +1,65 @@
+[
+  {
+    "def_inv_tmpl_id": 2,
+    "en": 0,
+    "id": 2,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA95450",
+    "pos_name": "Ketan POS"
+  },
+  {
+    "def_inv_tmpl_id": 3,
+    "en": 0,
+    "id": 3,
+    "pos_device_id": "8D86960B-4AFC-6744-859D-B26B6E71DF07",
+    "pos_name": "CVK ASUS LPTP"
+  },
+  {
+    "def_inv_tmpl_id": 4,
+    "en": 0,
+    "id": 4,
+    "pos_device_id": "2FE5314C-25B2-11B2-A85C-DCAD97FA5DB2",
+    "pos_name": "KAPIL EDGE"
+  },
+  {
+    "def_inv_tmpl_id": 5,
+    "en": 0,
+    "id": 5,
+    "pos_device_id": "82251C60-169F-1E46-B7CC-59C1597A0DDD",
+    "pos_name": "Chintan"
+  },
+  {
+    "def_inv_tmpl_id": 6,
+    "en": 0,
+    "id": 6,
+    "pos_device_id": "39444335-3533-4C42-5154-544C35334435",
+    "pos_name": "Anuraag-PC"
+  },
+  {
+    "def_inv_tmpl_id": 7,
+    "en": 1,
+    "id": 7,
+    "pos_device_id": "35444335-3433-5333-3034-4CCF7CBB9A51",
+    "pos_name": "HP-VICTUS-ANURAAG"
+  },
+  {
+    "def_inv_tmpl_id": 2,
+    "en": 1,
+    "id": 8,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA9545",
+    "pos_name": "KETAN"
+  },
+  {
+    "def_inv_tmpl_id": 8,
+    "en": 0,
+    "id": 9,
+    "pos_device_id": "4C4C4544-0037-4B10-8054-C8C04F573333",
+    "pos_name": "Pride Resort"
+  },
+  {
+    "def_inv_tmpl_id": 9,
+    "en": 1,
+    "id": 10,
+    "pos_device_id": "03000200-0400-0500-0006-000700080009",
+    "pos_name": "DWARKA-PC"
+  }
+]

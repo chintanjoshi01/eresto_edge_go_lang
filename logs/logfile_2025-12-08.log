@@ -1,0 +1,380 @@
+2025/12/08 18:10:35 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:10:35 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:10:35 MY IP Address:  192.168.29.252
+2025/12/08 18:10:35 MY Default Gateway:  192.168.29.1
+2025/12/08 18:10:46 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:10:46 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:10:46 MY IP Address:  192.168.29.252
+2025/12/08 18:10:46 MY Default Gateway:  192.168.29.1
+2025/12/08 18:11:04 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:11:04 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:11:04 MY IP Address:  192.168.29.252
+2025/12/08 18:11:04 MY Default Gateway:  192.168.29.1
+2025/12/08 18:11:04 [WebView2] Environment created successfully
+2025/12/08 18:12:32 Login apiUrl:  https://edge.eresto.app/api/v1/pos_login
+2025/12/08 18:12:32 config.DBconfigInstance.DbPath :  data/193/database/resto_193.db
+2025/12/08 18:12:32 DEBUG: No valid (non-empty string) UPI QR code URL provided or it was null/empty.
+2025/12/08 18:12:32 DEBUG: 'tat' key found but converted to 0. Original value: 0 (type: float64)
+2025/12/08 18:12:32 DEBUG: POS ID: 0 MOP: 2
+2025/12/08 18:12:32 Latest lisn after login: 0
+2025/12/08 18:12:32 Successfully obtained get_login_sync_data
+2025/12/08 18:12:33 Successfully obtained user_settings
+2025/12/08 18:12:33 Successfully obtained resto_profile
+2025/12/08 18:12:33 Successfully obtained cap_version
+2025/12/08 18:12:33 Successfully obtained get_pos_devices
+2025/12/08 18:12:33 Captain version data inserted/updated successfully into 'cap_version' table.
+2025/12/08 18:12:33 No pos id found
+2025/12/08 18:12:33 ERROR: GetUserInfos in ErestoLogin time : <nil>
+2025/12/08 18:13:58 User logged out, notifying captains and closing connections...
+2025/12/08 18:13:58 No clients connected for product ID 6.
+2025/12/08 18:13:58 Broadcasted logout update to all Captain apps.  { 8 map[message:POS Edge logged out successfully status:true] true 0}
+2025/12/08 18:13:58 WebSocket server not running, nothing to stop.
+2025/12/08 18:13:58 All client connections closed and user logged out.
+2025/12/08 18:14:09 Login apiUrl:  https://edge.eresto.app/api/v1/pos_login
+2025/12/08 18:14:10 config.DBconfigInstance.DbPath :  data/193/database/resto_193.db
+2025/12/08 18:14:10 DEBUG: No valid (non-empty string) UPI QR code URL provided or it was null/empty.
+2025/12/08 18:14:10 DEBUG: 'tat' key found but converted to 0. Original value: 0 (type: float64)
+2025/12/08 18:14:10 DEBUG: POS ID: 0 MOP: 2
+2025/12/08 18:14:10 Latest lisn after login: 0
+2025/12/08 18:14:10 Successfully obtained get_login_sync_data
+2025/12/08 18:14:10 Successfully obtained user_settings
+2025/12/08 18:14:10 Successfully obtained cap_version
+2025/12/08 18:14:10 Successfully obtained resto_profile
+2025/12/08 18:14:10 Successfully obtained get_pos_devices
+2025/12/08 18:14:10 Captain version data inserted/updated successfully into 'cap_version' table.
+2025/12/08 18:14:10 No pos id found
+2025/12/08 18:14:10 ERROR: GetUserInfos in ErestoLogin time : <nil>
+2025/12/08 18:14:18 Login apiUrl:  https://edge.eresto.app/api/v1/pos_login
+2025/12/08 18:14:18 config.DBconfigInstance.DbPath :  data/193/database/resto_193.db
+2025/12/08 18:14:18 DEBUG: No valid (non-empty string) UPI QR code URL provided or it was null/empty.
+2025/12/08 18:14:18 DEBUG: 'tat' key found but converted to 0. Original value: 0 (type: float64)
+2025/12/08 18:14:18 DEBUG: POS ID: 3 MOP: 2
+2025/12/08 18:14:18 Latest lisn after login: 1
+2025/12/08 18:14:18 Successfully obtained resto_profile
+2025/12/08 18:14:18 Successfully obtained promo_disc
+2025/12/08 18:14:18 Successfully obtained get_pos_devices
+2025/12/08 18:14:18 Successfully obtained get_login_sync_data
+2025/12/08 18:14:18 Successfully obtained menu
+2025/12/08 18:14:19 Successfully obtained user_settings
+2025/12/08 18:14:19 Successfully obtained tables
+2025/12/08 18:14:19 Successfully obtained cap_version
+2025/12/08 18:14:19 Pending data found, skipping menu and new tables storage.
+2025/12/08 18:14:19 Captain version data inserted/updated successfully into 'cap_version' table.
+2025/12/08 18:14:19 ERROR: GetUserInfos in ErestoLogin time : <nil>
+2025/12/08 18:14:22 Successfully cleared table: order_items
+2025/12/08 18:14:22 Successfully cleared table: table_kot
+2025/12/08 18:14:22 Successfully cleared table: invoice_master
+2025/12/08 18:14:22 Successfully cleared table: tables
+2025/12/08 18:14:22 Successfully cleared table: table_section
+2025/12/08 18:14:22 UPI QR Code image path is not configured.
+2025/12/08 18:14:22 Checking After ==> config.Hasnet true  | config.OnlineMode false  | config.ModeStatus 0
+2025/12/08 18:14:30 user:  {9 1 1 2025-12-08 62 1 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14028|laravel_sanctum_HB7ITefl5k2BS5zT5DCHpuNd3yVZhK6uYrINfQqH53384bb3 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:14:30 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:14:30 numPersonsToUpdate:  1
+2025/12/08 18:14:30 INFO: Invoice (ID: 19) customer details updated successfully.
+2025/12/08 18:14:30 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:14:30 No clients connected for product ID 6.
+2025/12/08 18:14:30 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:14:30 No clients connected for product ID 7.
+2025/12/08 18:14:30 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:16:24 Start EditKot fun and kot id:  20
+2025/12/08 18:16:24 before old ItemsMap:  map[48:{48 20 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}} 49:{49 20 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}} 50:{50 20 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:16:24 before new ItemsMap:  map[48:{48 20 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}} 49:{49 20 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}} 50:{50 20 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:16:24 after Deleted ItemsMap:  map[50:{50 20 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:16:24 after Updated  Items :  true [{49 20 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {48 20 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {50 20 0 0 0 7 Pesto Veg 349 1 0 0 [""] -1 1 { false} {0 false} {0 false} {2025-12-08T18:14:30Z true} 1799 {2025-12-08T18:14:30Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:16:24 Editkot kotId And invID :  20 19
+2025/12/08 18:16:24 Start Print KOT checkSettingPrint:  false  | forcePrint :  false
+2025/12/08 18:16:24 No clients connected for product ID 6.
+2025/12/08 18:16:24 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:16:24 No clients connected for product ID 7.
+2025/12/08 18:16:24 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:16:30 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:16:30 numPersonsToUpdate:  1
+2025/12/08 18:16:30 INFO: Invoice (ID: 19) customer details updated successfully.
+2025/12/08 18:16:30 LatestLisn:  2
+2025/12/08 18:16:30 Invoice no and serial number:  KOP002 2
+2025/12/08 18:16:30 Start Print Invoice
+2025/12/08 18:16:30 Ofline Hasnet:  true  | config.AppModeStatus: 0
+2025/12/08 18:16:30 No clients connected for product ID 6.
+2025/12/08 18:16:30 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:17 Startt  Send Invoice Id: 19
+2025/12/08 18:17:18 Invoice successfully sent {1 [{KOP002 775 true }]  {}} 19 775
+2025/12/08 18:17:18 Inn Invid not 0 
+2025/12/08 18:17:18 Latest lisn after calling SendInvoice:-  3
+2025/12/08 18:17:18 SSucesssfully Sent Invoice Id: 19
+2025/12/08 18:17:18 No clients connected for product ID 6.
+2025/12/08 18:17:18 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:26 user:  {9 1 1 2025-12-08 62 1 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14028|laravel_sanctum_HB7ITefl5k2BS5zT5DCHpuNd3yVZhK6uYrINfQqH53384bb3 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:17:26 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:17:26 numPersonsToUpdate:  1
+2025/12/08 18:17:26 INFO: Invoice (ID: 20) customer details updated successfully.
+2025/12/08 18:17:26 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:17:26 No clients connected for product ID 6.
+2025/12/08 18:17:26 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:26 No clients connected for product ID 7.
+2025/12/08 18:17:26 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:17:44 Start EditKot fun and kot id:  21
+2025/12/08 18:17:44 before old ItemsMap:  map[51:{51 21 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:26Z true} 1799 {2025-12-08T18:17:26Z true} {0 false} 0 0 {0 false} {0 false}} 52:{52 21 0 0 0 5 Spicy Paneer 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:26Z true} 1799 {2025-12-08T18:17:26Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:17:44 before new ItemsMap:  map[51:{51 21 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:26Z true} 1799 {2025-12-08T18:17:26Z true} {0 false} 0 0 {0 false} {0 false}} 52:{52 21 0 0 0 5 Spicy Paneer 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:26Z true} 1799 {2025-12-08T18:17:26Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:17:44 after Deleted ItemsMap:  map[]
+2025/12/08 18:17:44 after Updated  Items :  true [{52 21 0 0 0 5 Spicy Paneer 399 2 0 0 [""] 1 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {51 21 0 0 0 3 Arrabiatta Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:17:44 Editkot kotId And invID :  21 20
+2025/12/08 18:17:44 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:17:45 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:17:45 No clients connected for product ID 6.
+2025/12/08 18:17:45 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:45 No clients connected for product ID 7.
+2025/12/08 18:17:45 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:17:53 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:17:53 numPersonsToUpdate:  1
+2025/12/08 18:17:53 INFO: Invoice (ID: 20) customer details updated successfully.
+2025/12/08 18:17:53 LatestLisn:  3
+2025/12/08 18:17:53 Invoice no and serial number:  KOP003 3
+2025/12/08 18:17:53 Start Print Invoice
+2025/12/08 18:17:53 Startt  Send Invoice Id: 20
+2025/12/08 18:17:54 Invoice successfully sent {1 [{KOP003 0 true }]  {}} 20 0
+2025/12/08 18:17:54 Latest lisn after calling SendInvoice:-  4
+2025/12/08 18:17:54 SSucesssfully Sent Invoice Id: 20
+2025/12/08 18:17:54 No clients connected for product ID 6.
+2025/12/08 18:17:54 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:59 user:  {9 1 1 2025-12-08 62 1 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14028|laravel_sanctum_HB7ITefl5k2BS5zT5DCHpuNd3yVZhK6uYrINfQqH53384bb3 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:17:59 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:17:59 numPersonsToUpdate:  1
+2025/12/08 18:17:59 INFO: Invoice (ID: 21) customer details updated successfully.
+2025/12/08 18:17:59 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:17:59 No clients connected for product ID 6.
+2025/12/08 18:17:59 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:17:59 No clients connected for product ID 7.
+2025/12/08 18:17:59 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:18:03 Start EditKot fun and kot id:  22
+2025/12/08 18:18:03 before old ItemsMap:  map[53:{53 22 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}} 54:{54 22 0 0 0 6 Peri Peri Vegatable 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}} 55:{55 22 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:18:03 before new ItemsMap:  map[53:{53 22 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}} 54:{54 22 0 0 0 6 Peri Peri Vegatable 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}} 55:{55 22 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:18:03 after Deleted ItemsMap:  map[55:{55 22 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:18:03 after Updated  Items :  true [{54 22 0 0 0 6 Peri Peri Vegatable 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {53 22 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {55 22 0 0 0 7 Pesto Veg 349 1 0 0 [""] -1 1 { false} {0 false} {0 false} {2025-12-08T18:17:59Z true} 1799 {2025-12-08T18:17:59Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:18:03 Editkot kotId And invID :  22 21
+2025/12/08 18:18:03 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:18:03 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:18:03 No clients connected for product ID 6.
+2025/12/08 18:18:03 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:18:03 No clients connected for product ID 7.
+2025/12/08 18:18:03 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:18:09 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:18:09 numPersonsToUpdate:  1
+2025/12/08 18:18:09 INFO: Invoice (ID: 21) customer details updated successfully.
+2025/12/08 18:18:09 LatestLisn:  4
+2025/12/08 18:18:09 Invoice no and serial number:  KOP004 4
+2025/12/08 18:18:09 Start Print Invoice
+2025/12/08 18:18:09 Ofline Hasnet:  true  | config.AppModeStatus: 0
+2025/12/08 18:18:09 No clients connected for product ID 6.
+2025/12/08 18:18:09 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:19:00 user:  {9 1 1 2025-12-08 62 1 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14028|laravel_sanctum_HB7ITefl5k2BS5zT5DCHpuNd3yVZhK6uYrINfQqH53384bb3 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:19:00 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:19:00 numPersonsToUpdate:  1
+2025/12/08 18:19:00 INFO: Invoice (ID: 22) customer details updated successfully.
+2025/12/08 18:19:00 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:19:00 No clients connected for product ID 6.
+2025/12/08 18:19:00 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:19:00 No clients connected for product ID 7.
+2025/12/08 18:19:00 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:19:09 Start EditKot fun and kot id:  23
+2025/12/08 18:19:09 before old ItemsMap:  map[56:{56 23 0 0 0 1 Margeritha Pizza 299 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:19:00Z true} 1799 {2025-12-08T18:19:00Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:19:09 before new ItemsMap:  map[56:{56 23 0 0 0 1 Margeritha Pizza 299 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:19:00Z true} 1799 {2025-12-08T18:19:00Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:19:09 after Deleted ItemsMap:  map[]
+2025/12/08 18:19:09 after Updated  Items :  true [{56 23 0 0 0 1 Margeritha Pizza 299 2 0 0 [""] 1 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:19:09 Editkot kotId And invID :  23 22
+2025/12/08 18:19:09 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:19:09 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:19:09 No clients connected for product ID 6.
+2025/12/08 18:19:09 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:19:09 No clients connected for product ID 7.
+2025/12/08 18:19:09 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:20:02 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:20:02 numPersonsToUpdate:  1
+2025/12/08 18:20:02 INFO: Invoice (ID: 22) customer details updated successfully.
+2025/12/08 18:20:02 LatestLisn:  5
+2025/12/08 18:20:02 Invoice no and serial number:  KOP005 5
+2025/12/08 18:20:02 Start Print Invoice
+2025/12/08 18:20:02 Startt  Send Invoice Id: 22
+2025/12/08 18:20:03 Invoice successfully sent {1 [{KOP005 0 true }]  {}} 22 0
+2025/12/08 18:20:03 Latest lisn after calling SendInvoice:-  6
+2025/12/08 18:20:03 SSucesssfully Sent Invoice Id: 22
+2025/12/08 18:20:03 No clients connected for product ID 6.
+2025/12/08 18:20:03 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:20:10 user:  {9 1 1 2025-12-08 62 1 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14028|laravel_sanctum_HB7ITefl5k2BS5zT5DCHpuNd3yVZhK6uYrINfQqH53384bb3 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:20:10 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:20:10 numPersonsToUpdate:  1
+2025/12/08 18:20:10 INFO: Invoice (ID: 23) customer details updated successfully.
+2025/12/08 18:20:10 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:20:10 No clients connected for product ID 6.
+2025/12/08 18:20:10 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:20:10 No clients connected for product ID 7.
+2025/12/08 18:20:10 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:20:23 Start EditKot fun and kot id:  24
+2025/12/08 18:20:23 before old ItemsMap:  map[57:{57 24 0 0 0 1 Margeritha Pizza 299 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}} 58:{58 24 0 0 0 5 Spicy Paneer 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:20:23 before new ItemsMap:  map[57:{57 24 0 0 0 1 Margeritha Pizza 299 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}} 58:{58 24 0 0 0 5 Spicy Paneer 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:20:23 after Deleted ItemsMap:  map[58:{58 24 0 0 0 5 Spicy Paneer 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:20:23 after Updated  Items :  true [{57 24 0 0 0 1 Margeritha Pizza 299 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {58 24 0 0 0 5 Spicy Paneer 399 1 0 0 [""] -1 1 { false} {0 false} {0 false} {2025-12-08T18:20:10Z true} 1799 {2025-12-08T18:20:10Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:20:23 Editkot kotId And invID :  24 23
+2025/12/08 18:20:23 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:20:24 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:20:24 No clients connected for product ID 6.
+2025/12/08 18:20:24 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:20:24 No clients connected for product ID 7.
+2025/12/08 18:20:24 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:27:04 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:27:04 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:27:04 MY IP Address:  192.168.29.252
+2025/12/08 18:27:04 MY Default Gateway:  192.168.29.1
+2025/12/08 18:27:09 UPI QR Code image path is not configured.
+2025/12/08 18:27:10 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 18:27:58 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:27:58 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:27:58 MY IP Address:  192.168.29.252
+2025/12/08 18:27:58 MY Default Gateway:  192.168.29.1
+2025/12/08 18:28:17 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:28:17 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:28:17 MY IP Address:  192.168.29.252
+2025/12/08 18:28:17 MY Default Gateway:  192.168.29.1
+2025/12/08 18:28:37 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 18:28:37 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 18:28:37 MY IP Address:  192.168.29.252
+2025/12/08 18:28:37 MY Default Gateway:  192.168.29.1
+2025/12/08 18:28:37 [WebView2] Environment created successfully
+2025/12/08 18:28:45 UPI QR Code image path is not configured.
+2025/12/08 18:28:45 Error fetching sections: no such table: table_section
+2025/12/08 18:28:45 ERROR: GetTablesJSON in GetTables time : failed to query tables: no such table: tables
+2025/12/08 18:28:45 User logged out, notifying captains and closing connections...
+2025/12/08 18:28:45 No clients connected for product ID 6.
+2025/12/08 18:28:45 Broadcasted logout update to all Captain apps.  { 8 map[message:POS Edge logged out successfully status:true] true 0}
+2025/12/08 18:28:45 WebSocket server not running, nothing to stop.
+2025/12/08 18:28:45 All client connections closed and user logged out.
+2025/12/08 18:28:45 Checking After ==> config.Hasnet true  | config.OnlineMode false  | config.ModeStatus 0
+2025/12/08 18:30:49 Login apiUrl:  https://edge.eresto.app/api/v1/pos_login
+2025/12/08 18:30:50 config.DBconfigInstance.DbPath :  data/193/database/resto_193.db
+2025/12/08 18:30:50 DEBUG: No valid (non-empty string) UPI QR code URL provided or it was null/empty.
+2025/12/08 18:30:50 DEBUG: 'tat' key found but converted to 0. Original value: 0 (type: float64)
+2025/12/08 18:30:50 DEBUG: POS ID: 3 MOP: 2
+2025/12/08 18:30:50 Latest lisn after login: 5
+2025/12/08 18:30:50 Successfully obtained get_pos_devices
+2025/12/08 18:30:50 Successfully obtained resto_profile
+2025/12/08 18:30:50 Successfully obtained tables
+2025/12/08 18:30:50 Successfully obtained menu
+2025/12/08 18:30:50 Successfully obtained promo_disc
+2025/12/08 18:30:50 Successfully obtained user_settings
+2025/12/08 18:30:50 Successfully obtained get_login_sync_data
+2025/12/08 18:30:50 Successfully obtained cap_version
+2025/12/08 18:30:50 Pending data found, skipping menu and new tables storage.
+2025/12/08 18:30:50 Captain version data inserted/updated successfully into 'cap_version' table.
+2025/12/08 18:30:50 ERROR: GetUserInfos in ErestoLogin time : <nil>
+2025/12/08 18:30:53 Nothing Syncing 0 LatestLisn: 7
+2025/12/08 18:30:53 UPI QR Code image path is not configured.
+2025/12/08 18:30:53 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 18:31:15 user:  {10 1 1 2025-12-08 62 5 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14030|laravel_sanctum_zVHyIxHt69fVkDN2bIdaxkqtJB3aSr9d0Mcu9ufd006b2a65 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:31:15 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:31:15 numPersonsToUpdate:  1
+2025/12/08 18:31:15 INFO: Invoice (ID: 24) customer details updated successfully.
+2025/12/08 18:31:15 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:31:15 No clients connected for product ID 6.
+2025/12/08 18:31:15 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:31:15 No clients connected for product ID 7.
+2025/12/08 18:31:15 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:31:19 Start EditKot fun and kot id:  25
+2025/12/08 18:31:19 before old ItemsMap:  map[59:{59 25 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}} 60:{60 25 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:19 before new ItemsMap:  map[59:{59 25 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}} 60:{60 25 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:19 after Deleted ItemsMap:  map[60:{60 25 0 0 0 7 Pesto Veg 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:19 after Updated  Items :  true [{59 25 0 0 0 2 Farmers Pizza 349 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {60 25 0 0 0 7 Pesto Veg 349 1 0 0 [""] -1 1 { false} {0 false} {0 false} {2025-12-08T18:31:15Z true} 1799 {2025-12-08T18:31:15Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:19 Editkot kotId And invID :  25 24
+2025/12/08 18:31:19 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:31:19 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:31:19 No clients connected for product ID 6.
+2025/12/08 18:31:19 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:31:19 No clients connected for product ID 7.
+2025/12/08 18:31:19 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:31:45 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:31:45 numPersonsToUpdate:  1
+2025/12/08 18:31:45 INFO: Invoice (ID: 24) customer details updated successfully.
+2025/12/08 18:31:45 LatestLisn:  7
+2025/12/08 18:31:45 Invoice no and serial number:  KOP007 7
+2025/12/08 18:31:45 Start Print Invoice
+2025/12/08 18:31:45 Startt  Send Invoice Id: 24
+2025/12/08 18:31:45 Invoice successfully sent {1 [{KOP007 0 true }]  {}} 24 0
+2025/12/08 18:31:45 Latest lisn after calling SendInvoice:-  8
+2025/12/08 18:31:45 SSucesssfully Sent Invoice Id: 24
+2025/12/08 18:31:45 No clients connected for product ID 6.
+2025/12/08 18:31:45 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:31:51 user:  {10 1 1 2025-12-08 62 5 1,2,4,8,10,11,12,13 2 { false} 0 3 1 193 VP 14030|laravel_sanctum_zVHyIxHt69fVkDN2bIdaxkqtJB3aSr9d0Mcu9ufd006b2a65 1799 Vishal Parmar 1 2026-10-15 0 0 2 1 1 { true}}
+2025/12/08 18:31:51 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:31:51 numPersonsToUpdate:  1
+2025/12/08 18:31:51 INFO: Invoice (ID: 25) customer details updated successfully.
+2025/12/08 18:31:51 Start Print KOT checkSettingPrint:  true  | forcePrint :  false
+2025/12/08 18:31:51 No clients connected for product ID 6.
+2025/12/08 18:31:51 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:31:51 No clients connected for product ID 7.
+2025/12/08 18:31:51 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:31:55 Start EditKot fun and kot id:  26
+2025/12/08 18:31:55 before old ItemsMap:  map[61:{61 26 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}} 62:{62 26 0 0 0 9 Cheese Loades 499 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}} 63:{63 26 0 0 0 10 Agli-O-Olio 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:55 before new ItemsMap:  map[61:{61 26 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}} 62:{62 26 0 0 0 9 Cheese Loades 499 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}} 63:{63 26 0 0 0 10 Agli-O-Olio 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:55 after Deleted ItemsMap:  map[63:{63 26 0 0 0 10 Agli-O-Olio 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:55 after Updated  Items :  true [{62 26 0 0 0 9 Cheese Loades 499 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {61 26 0 0 0 4 Paneer Makhani Indiana 399 1 0 0 [""] 0 0 { false} {0 false} {0 false} { false} 0 { false} {0 false} 0 0 {0 false} {0 false}} {63 26 0 0 0 10 Agli-O-Olio 399 1 0 0 [""] -1 1 { false} {0 false} {0 false} {2025-12-08T18:31:51Z true} 1799 {2025-12-08T18:31:51Z true} {0 false} 0 0 {0 false} {0 false}}]
+2025/12/08 18:31:55 Editkot kotId And invID :  26 25
+2025/12/08 18:31:55 Start Print KOT checkSettingPrint:  true  | forcePrint :  true
+2025/12/08 18:31:55 DEBUG: Printer Call:  The operation completed successfully.
+2025/12/08 18:31:55 No clients connected for product ID 6.
+2025/12/08 18:31:55 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 18:31:55 No clients connected for product ID 7.
+2025/12/08 18:31:55 Broadcasted kitchen pending items update to all Kitchen apps.  { 57 map[message:Kot Updated. please Refresh status:true] true 0}
+2025/12/08 18:31:59 existingNumPersons:  1 , numberOfPersons :  1
+2025/12/08 18:31:59 numPersonsToUpdate:  1
+2025/12/08 18:31:59 INFO: Invoice (ID: 25) customer details updated successfully.
+2025/12/08 18:31:59 LatestLisn:  8
+2025/12/08 18:31:59 Invoice no and serial number:  KOP008 8
+2025/12/08 18:31:59 Start Print Invoice
+2025/12/08 18:31:59 Startt  Send Invoice Id: 25
+2025/12/08 18:31:59 Invoice successfully sent {1 [{KOP008 0 true }]  {}} 25 0
+2025/12/08 18:31:59 Latest lisn after calling SendInvoice:-  9
+2025/12/08 18:31:59 SSucesssfully Sent Invoice Id: 25
+2025/12/08 18:31:59 No clients connected for product ID 6.
+2025/12/08 18:31:59 Broadcasted table status update to all Captain apps. { 100 <nil> true 0}
+2025/12/08 19:15:50 UPI QR Code image path is not configured.
+2025/12/08 19:15:50 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:17:39 UPI QR Code image path is not configured.
+2025/12/08 19:17:40 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:19:00 UPI QR Code image path is not configured.
+2025/12/08 19:19:00 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:19:27 UPI QR Code image path is not configured.
+2025/12/08 19:19:27 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:21:42 UPI QR Code image path is not configured.
+2025/12/08 19:21:43 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:23:17 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 19:23:17 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 19:23:17 MY IP Address:  192.168.29.252
+2025/12/08 19:23:17 MY Default Gateway:  192.168.29.1
+2025/12/08 19:23:19 UPI QR Code image path is not configured.
+2025/12/08 19:23:19 Checking After ==> config.Hasnet true  | config.OnlineMode true  | config.ModeStatus 0
+2025/12/08 19:23:36 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 19:23:36 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 19:23:36 MY IP Address:  192.168.29.252
+2025/12/08 19:23:36 MY Default Gateway:  192.168.29.1
+2025/12/08 19:23:36 [WebView2] Environment created successfully
+2025/12/08 19:23:45 UPI QR Code image path is not configured.
+2025/12/08 19:23:45 ERROR: GetTablesJSON in GetTables time : failed to query tables: no such table: tables
+2025/12/08 19:23:45 Error fetching sections: no such table: table_section
+2025/12/08 19:23:45 User logged out, notifying captains and closing connections...
+2025/12/08 19:23:45 No clients connected for product ID 6.
+2025/12/08 19:23:45 Broadcasted logout update to all Captain apps.  { 8 map[message:POS Edge logged out successfully status:true] true 0}
+2025/12/08 19:23:45 WebSocket server not running, nothing to stop.
+2025/12/08 19:23:45 All client connections closed and user logged out.
+2025/12/08 19:23:45 Checking After ==> config.Hasnet true  | config.OnlineMode false  | config.ModeStatus 0
+2025/12/08 19:23:49 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 19:23:49 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 19:23:49 MY IP Address:  192.168.29.252
+2025/12/08 19:23:49 MY Default Gateway:  192.168.29.1
+2025/12/08 19:23:49 Application is shutting down, database connection closed.
+2025/12/08 19:23:49 No clients connected for product ID 6.
+2025/12/08 19:23:49 Broadcasted logout update to all Captain apps.  { 8 map[message:POS Edge logged out successfully status:true] true 0}
+2025/12/08 19:23:49 WebSocket server not running, nothing to stop.
+2025/12/08 19:23:49 Event 'appShutdown' emitted with message: Application is shutting down
+2025/12/08 19:58:22 BaseDir : D:\GoProjects\eresto_pos
+2025/12/08 19:58:22 INFO: Successfully set Port from pos.ini to: 50510
+2025/12/08 19:58:22 MY IP Address:  192.168.29.252
+2025/12/08 19:58:22 MY Default Gateway:  192.168.29.1

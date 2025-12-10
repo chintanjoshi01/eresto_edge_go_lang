@@ -1,0 +1,21 @@
+[
+  {
+    "IMEI": null,
+    "aa": 3,
+    "app_gf": "0.00",
+    "can_day_end": 1,
+    "can_do_billing": 1,
+    "device_lock": 0,
+    "email": "kps@gm.com",
+    "id": 1799,
+    "mobile": "9898087122",
+    "name": "Ketan Patel",
+    "notification": null,
+    "role_id": 1,
+    "role_name": "Root Admin",
+    "short_name": "KPA",
+    "status": 1,
+    "user_name": "KP-ADMIN",
+    "user_time_out": 1440
+  }
+]

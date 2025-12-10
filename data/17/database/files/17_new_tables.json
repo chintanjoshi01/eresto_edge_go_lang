@@ -1,0 +1,220 @@
+{
+  "tab_sections": [
+    {
+      "disp_order": 1,
+      "id": 1,
+      "order_type": 1,
+      "pt_id": 0,
+      "section": "Dine-In",
+      "tab_type": 1
+    },
+    {
+      "disp_order": 2,
+      "id": 2,
+      "order_type": 2,
+      "pt_id": 0,
+      "section": "TakeAway",
+      "tab_type": 2
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T1",
+      "tab_status": 5,
+      "tab_type": 1
+    },
+    {
+      "id": 2,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T2",
+      "tab_status": 5,
+      "tab_type": 1
+    },
+    {
+      "id": 3,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T3",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 4,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T4",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 5,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T5",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 6,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T6",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 7,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T7",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 8,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T8",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 9,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T9",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 10,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T10",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 11,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T11",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 12,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T12",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 13,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T13",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 14,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T14",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 15,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T15",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 16,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T16",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 17,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T17",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 18,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T18",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 19,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T19",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 20,
+      "order_type": 1,
+      "seating": 4,
+      "section_id": 1,
+      "tab_label": "T20",
+      "tab_status": 1,
+      "tab_type": 1
+    },
+    {
+      "id": 21,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 2,
+      "tab_label": "Parcel - Patan",
+      "tab_status": 1,
+      "tab_type": 2
+    },
+    {
+      "id": 22,
+      "order_type": 2,
+      "seating": 0,
+      "section_id": 2,
+      "tab_label": "Parcel - Veraval",
+      "tab_status": 1,
+      "tab_type": 2
+    }
+  ]
+}

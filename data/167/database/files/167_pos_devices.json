@@ -1,0 +1,30 @@
+[
+  {
+    "def_inv_tmpl_id": 8,
+    "en": 1,
+    "id": 1,
+    "pos_device_id": "82251C60-169F-1E46-B7CC-59C1597A0DDD",
+    "pos_name": "Chintan"
+  },
+  {
+    "def_inv_tmpl_id": 23,
+    "en": 1,
+    "id": 2,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA9545",
+    "pos_name": "Ketan POS"
+  },
+  {
+    "def_inv_tmpl_id": 24,
+    "en": 1,
+    "id": 3,
+    "pos_device_id": "35444335-3433-5333-3034-4CCF7CBB9A51",
+    "pos_name": "HP-VICTUS-ANURAAG"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 1,
+    "id": 4,
+    "pos_device_id": "5EDA2B9F-6F4D-11EB-810A-7C8AE16C21FF",
+    "pos_name": "PRINCE"
+  }
+]

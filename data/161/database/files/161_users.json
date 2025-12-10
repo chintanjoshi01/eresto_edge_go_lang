@@ -1,0 +1,40 @@
+[
+  {
+    "IMEI": "",
+    "aa": 3,
+    "app_gf": "0.00",
+    "can_day_end": 1,
+    "can_do_billing": 0,
+    "device_lock": 0,
+    "email": "tps-rjt@gmail.com",
+    "id": 1594,
+    "mobile": "8401975488",
+    "name": "Vishalbhai",
+    "notification": "[{\"id\":1,\"en\":0,\"mute\":0},{\"id\":2,\"en\":0,\"mute\":0},{\"id\":3,\"en\":0,\"mute\":0}]",
+    "role_id": 2,
+    "role_name": "Super Admin",
+    "short_name": "V",
+    "status": 3,
+    "user_name": "TPS-RJT",
+    "user_time_out": 1440
+  },
+  {
+    "IMEI": null,
+    "aa": 3,
+    "app_gf": "0.00",
+    "can_day_end": 1,
+    "can_do_billing": 0,
+    "device_lock": 0,
+    "email": null,
+    "id": 1596,
+    "mobile": "7383640227",
+    "name": "ESE-SCIENTIST",
+    "notification": "[{\"id\":1,\"en\":1,\"mute\":0},{\"id\":2,\"en\":1,\"mute\":0},{\"id\":3,\"en\":0,\"mute\":0}]",
+    "role_id": 2,
+    "role_name": "Super Admin",
+    "short_name": "E",
+    "status": 3,
+    "user_name": "ESE-SCIENTIST",
+    "user_time_out": 1440
+  }
+]

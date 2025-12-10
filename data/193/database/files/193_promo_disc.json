@@ -1,0 +1,18 @@
+[
+  {
+    "coupon_code": "DO",
+    "coupon_name": "Diwali Offer",
+    "disc": 20,
+    "disc_type": 2,
+    "id": 1,
+    "status": 1
+  },
+  {
+    "coupon_code": "SO",
+    "coupon_name": "Special Offer",
+    "disc": 150,
+    "disc_type": 1,
+    "id": 2,
+    "status": 1
+  }
+]

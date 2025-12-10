@@ -1,0 +1,23 @@
+[
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 1,
+    "id": 1,
+    "pos_device_id": "35444335-3433-5333-3034-4CCF7CBB9A51",
+    "pos_name": "HP-VICTUS-ANURAAG"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 2,
+    "pos_device_id": "3176D238-588E-6246-9A57-A6D1889F5669",
+    "pos_name": "PORT`O PIZZA"
+  },
+  {
+    "def_inv_tmpl_id": 2,
+    "en": 1,
+    "id": 3,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA9545",
+    "pos_name": "Ketan POS"
+  }
+]

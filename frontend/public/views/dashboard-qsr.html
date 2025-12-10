@@ -1,0 +1,1469 @@
+<div class="dashbaord-qsr">
+    <!-- Main Grid -->
+    <div class="container-fluid p-2">
+        
+        <div class="row no-gutters">
+            <div class="col pr-0" style="max-width: calc(100vw - 276px);width: calc(100vw - 292px);">
+
+                <div class="row m-auto scroll_container_h align-content-start max-height140 w-100" id="initAnimLogo" style="display: none;">
+                    <div class="min-height140 d-flex align-items-center w-100 justify-content-center" style="width: 202px;">
+                        <img src="./assets/images/eresto_anim.gif" width="500" alt="Eresto">
+                    </div>
+                </div>
+
+                <section class="card left-pos-container">
+                    <div class="card-header pos-order-header d-flex align-items-center justify-content-between p-2">
+                        <h5 class="modal-title subtitle_1_lg d-flex align-items-center ng600 p-1">
+                            Invoice / KOT (Kitchen Order Ticket)
+                        </h5>  
+                        <div class="pos-header-btns hide">
+                            <span class="material-icons material-medium icon-box red-box p-1 mr-1 cp" aria-hidden="true"  onclick="back_home_screen()">close</span>
+                        </div>      
+                    </div>
+                    <div class="card-body pos-order-container neutral_bg_50 p-2">
+                        <div class="row no-gutters">   
+                            <div class="col-6 pr-0 card-brd-rdx" id="second_screen">
+                                <div>
+                                    <div class="row no-gutters white_bg card-box-shdw card-brd-rdx">
+                                        <div class="col-3 pr-0 y_scrolling max-height-resto-menu" style="border-top-left-radius: 6px; border-bottom-left-radius: 6px;">
+                                            <div class="white_bg w-100 cat_content tabindex1" id="all_category">
+                                            </div>
+                                        </div>
+                                        <div class="col-9 px-1 item_content max-height-resto-menu" style="border-top-right-radius: 6px; border-bottom-right-radius: 6px;">
+                                            <div class="row m-0 pt-2">
+                                                <div class="col px-1">
+                                                    <div class="form-outline d-flex align-items-center search_header px-2">
+                                                        <span class="material-icons-round neutral_500">search</span>
+                                                        <input type="search" name="search_items" class="form-control serach_item search_box search_items tabindex2" placeholder="Search item" aria-label="Search" style="padding: 5px;"/>
+                                                        <!-- <span class="material-icons-outlined search_close neutral_400 icon_font_20 close_btn cp hide">close</span> -->
+                                                    </div>
+                                                </div>
+                                                <div class="col-auto px-1">
+                                                    <div class="input-group">
+                                                        <div class="input-group-prepend">
+                                                            <label class="input-group-text" for="price_template_id">
+                                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#6A6968" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path d="M11.8529 6.59768C8.89698 6.58964 6.48155 9.01389 6.47584 11.9931C6.47071 14.9678 8.88216 17.3983 11.8404 17.4012C13.2638 17.4029 14.6295 16.8354 15.6372 15.8235C16.6448 14.8117 17.2119 13.4384 17.2135 12.0058C17.2152 10.5731 16.6514 9.19849 15.6461 8.18428C14.6407 7.17007 13.2763 6.59935 11.8529 6.59768ZM11.8415 16.6838C10.9209 16.6832 10.0211 16.4078 9.25603 15.8924C8.49092 15.377 7.89485 14.6448 7.54321 13.7884C7.19157 12.9321 7.10016 11.99 7.28054 11.0813C7.46093 10.1726 7.905 9.33819 8.5566 8.68356C9.20819 8.02894 10.038 7.58351 10.9411 7.40363C11.8443 7.22374 12.7801 7.31747 13.6303 7.67297C14.4805 8.02847 15.2069 8.62976 15.7175 9.4008C16.2281 10.1718 16.5001 11.078 16.4991 12.0046C16.4953 13.2459 16.0032 14.4352 15.1303 15.3122C14.2574 16.1891 13.0749 16.6823 11.8415 16.6838Z"
+                                                                        fill="" />
+                                                                    <path d="M11.8489 8.03125C11.0693 8.03046 10.307 8.26236 9.65835 8.69763C9.00968 9.1329 8.50382 9.752 8.20472 10.4766C7.90562 11.2013 7.82672 11.9989 7.978 12.7687C8.12928 13.5384 8.50394 14.2458 9.05461 14.8012C9.60528 15.3567 10.3072 15.7353 11.0717 15.8892C11.8361 16.0432 12.6288 15.9655 13.3494 15.666C14.07 15.3665 14.6862 14.8587 15.12 14.2068C15.5539 13.5548 15.7859 12.7881 15.7868 12.0034C15.7861 10.9516 15.3712 9.94304 14.6331 9.19853C13.8951 8.45402 12.8939 8.03428 11.8489 8.03125ZM12.8953 10.6701C12.9044 10.6925 12.9495 10.7098 12.9791 10.712C13.0698 10.7172 13.161 10.7115 13.2522 10.7149C13.2999 10.7144 13.3472 10.7233 13.3914 10.7412C13.4356 10.7591 13.4758 10.7856 13.5098 10.8192C13.5438 10.8528 13.5709 10.8928 13.5896 10.937C13.6082 10.9811 13.6179 11.0285 13.6183 11.0765C13.6166 11.2762 13.4609 11.4249 13.2465 11.4306C13.1593 11.4323 13.0715 11.4249 12.9854 11.434C12.9664 11.4368 12.9484 11.4439 12.9327 11.4549C12.917 11.4659 12.904 11.4803 12.8947 11.4972C12.67 12.3133 12.1255 12.7569 11.2935 12.8941C11.326 12.928 11.354 12.9584 11.3825 12.9877C11.8501 13.4583 12.3176 13.9285 12.7852 14.3984C12.8736 14.4867 12.9352 14.5855 12.9255 14.714C12.9235 14.7783 12.9034 14.8406 12.8675 14.8939C12.8317 14.9471 12.7816 14.989 12.7231 15.0148C12.6659 15.0433 12.602 15.0552 12.5385 15.0494C12.475 15.0435 12.4143 15.02 12.3633 14.9815C12.3315 14.9578 12.3021 14.9311 12.2755 14.9017C11.5895 14.2118 10.9035 13.522 10.2175 12.8321C10.1206 12.7351 10.0488 12.6295 10.071 12.4849C10.0989 12.2955 10.2409 12.1744 10.4451 12.1715C10.6942 12.1675 10.9446 12.179 11.1932 12.1669C11.6271 12.1463 11.9356 11.9253 12.1289 11.5374C12.142 11.5049 12.1529 11.4715 12.1614 11.4375C12.1084 11.4346 12.0668 11.4312 12.0251 11.4312C11.4948 11.4306 10.964 11.4335 10.4342 11.4295C10.1446 11.4272 9.97353 11.1517 10.1041 10.9078C10.1799 10.766 10.3048 10.7138 10.4593 10.7138C10.9776 10.7143 11.4962 10.7143 12.0149 10.7138H12.1631C12.1409 10.6638 12.1283 10.6271 12.1101 10.5938C11.9037 10.219 11.5963 10.009 11.1618 10.0067C10.9286 10.0061 10.6948 10.0113 10.4616 10.0055C10.1782 9.99809 10.0003 9.75933 10.0904 9.51484C10.1451 9.36447 10.2786 9.27839 10.4662 9.27839C11.2781 9.28068 12.0896 9.28394 12.9004 9.28815C13.0196 9.28871 13.1382 9.287 13.2568 9.29044C13.4729 9.29676 13.6246 9.4431 13.6257 9.64512C13.626 9.69312 13.6167 9.74069 13.5984 9.78501C13.5801 9.82933 13.5531 9.8695 13.5191 9.90312C13.4851 9.93674 13.4446 9.96313 13.4003 9.98072C13.3559 9.99832 13.3085 10.0068 13.2608 10.0055C13.0829 10.0113 12.9044 10.0061 12.7265 10.0067C12.6889 10.0073 12.6507 10.0107 12.6313 10.0113C12.7191 10.2328 12.804 10.4532 12.8953 10.6701Z"
+                                                                        fill="" />
+                                                                    <path d="M20.6751 7.76942C20.6746 7.00152 20.4242 6.30994 19.8894 5.76126C18.5944 4.43264 17.2869 3.11606 15.9669 1.81153C15.3995 1.25024 14.689 1 13.893 1C11.1326 1 8.37196 1.00019 5.61116 1.00057C4.13031 1.00172 3.00185 2.1358 3.00128 3.62398C2.99957 9.20883 2.99957 14.7937 3.00128 20.3785C3.00185 21.675 3.8549 22.7069 5.12591 22.9606C5.15885 22.9704 5.19075 22.9835 5.22113 22.9996H18.457C18.8744 22.8843 19.2872 22.7643 19.6385 22.49C20.3034 21.9694 20.6723 21.2893 20.6734 20.4422C20.6814 16.2181 20.682 11.9939 20.6751 7.76942ZM17.8891 12.6162C17.7836 13.9024 17.2778 15.0376 16.4327 16.0104C15.5234 17.0791 14.2698 17.7924 12.8911 18.0254C12.6704 18.065 12.4463 18.088 12.224 18.1184H11.4639C11.4377 18.1102 11.4111 18.1039 11.384 18.0995C10.3448 18.0295 9.3427 17.6827 8.48049 17.0945C7.05267 16.12 6.17397 14.7765 5.85807 13.0662C5.81587 12.84 5.7942 12.6099 5.76341 12.382V11.617C5.77025 11.5826 5.77881 11.5481 5.78394 11.5131C5.82442 11.2382 5.85008 10.9599 5.90654 10.6878C6.46934 7.97834 8.90758 5.9432 11.6566 5.88237C13.0302 5.85252 14.2938 6.2095 15.3949 7.03939C17.2413 8.43001 18.0778 10.3044 17.8891 12.6162Z"
+                                                                        fill="" />
+                                                                </svg>
+                                                            </label>
+                                                        </div>
+                                                        <select class="form-control custom-select" id="price_template_id" onchange="change_price_template(this)" style="background-color: #e9ecef;">
+                                                            <option value="0" selected>Default</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="row m-0 px-0 pt-2 pb-2 selectUnselectItem" id="all_category_items">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+
+                            <div class="col p-0 ml-2 right-col-table right_detail_content card-brd-rdx">
+                                <!-- KOT View start -->
+                                <div class="dash_left_h invoice-container" id="kot_invoice_box">
+                                    <div class="row m-0 pt-2 pb-2">
+                                        <!-- KOT Dine in View start -->
+                                        <div class="col-2 pl-2 sectionbox-tab">
+                                           <div class="sel_tab_sectionsbox">
+
+                                           </div>
+                                        </div>
+                                        <div class="col-auto d-flex align-items-center edit_inv_title hide">
+                                            <div class="badge badge-red d-flex align-items-center justify-content-center" id="edit_inv_no" style="line-height: 30px;"></div>
+                                            <div class="ml-2" id="tab_label" style="height:38px;"></div>
+                                            <div class="ml-2" id="ed_oms_date" style="height:38px;"></div>
+                                        </div>
+                                        <div class="col pr-2 d-flex justify-content-end">
+                                            <div class="d-flex align-items-center table_select mr-2">
+                                                <svg class="dineInIcon" width="24" height="24" viewBox="0 0 24 24" fill="#6A6968"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <g clip-path="url(#clip0_79_6683)">
+                                                        <path
+                                                            d="M21.9999 4.64187V12.4209C21.8761 12.8459 21.6825 13.2278 21.2521 13.4107C21.0262 13.5076 20.7733 13.556 20.5312 13.5721C20.1116 13.599 19.692 13.5775 19.2616 13.5775V17.241C19.692 17.241 20.1116 17.2357 20.5312 17.241C20.8379 17.2464 21.0154 17.3755 21.0584 17.6069C21.1122 17.8597 20.9724 18.0803 20.7141 18.1341C20.6227 18.1502 20.5312 18.161 20.4398 18.161C19.3369 18.161 18.2341 18.161 17.1313 18.161C16.7224 18.161 16.5072 18.0049 16.5019 17.7091C16.4965 17.4078 16.7224 17.241 17.142 17.241C17.5294 17.241 17.9113 17.241 18.3202 17.241V13.5775H18.0942C17.4164 13.5775 16.7332 13.5882 16.0553 13.5775C14.9579 13.556 14.3177 12.4209 14.8772 11.4902C15.1516 11.0383 15.5766 10.8285 16.1038 10.8285C17.0613 10.8285 18.0243 10.8285 18.9819 10.8285H19.2509V10.5756C19.2509 8.70889 19.2509 6.83677 19.2509 4.97003C19.2509 4.30295 19.5844 3.79188 20.1439 3.58745C20.8917 3.31309 21.6878 3.70581 21.9299 4.46434C21.9515 4.52889 21.9784 4.58269 21.9999 4.64187Z"
+                                                            fill="" />
+                                                        <path
+                                                            d="M17.4109 9.37048C17.4055 9.72016 17.2657 9.90306 16.916 9.91382C16.421 9.92458 16.0068 10.1236 15.598 10.3657C14.5166 11.0059 13.4353 11.0005 12.3486 10.3657C12.0797 10.2097 11.7945 10.0806 11.4825 9.9192V17.2355C11.5525 17.2409 11.6278 17.2463 11.7031 17.2463C12.2142 17.2463 12.7198 17.2409 13.2255 17.2517C13.629 17.2571 13.8603 17.5906 13.6989 17.908C13.5913 18.1232 13.3923 18.1716 13.1771 18.1716H11.6923C10.7563 18.1716 9.81482 18.1716 8.87876 18.1716C8.47529 18.1716 8.25472 18.0048 8.25472 17.709C8.25472 17.4131 8.47529 17.2463 8.87876 17.2463C9.42211 17.2463 9.96545 17.2463 10.5249 17.2463V9.93534C10.3259 10.0214 10.1484 10.0967 9.97621 10.172C9.54046 10.3657 9.12623 10.6293 8.67434 10.7477C7.92656 10.9413 7.17879 10.8337 6.50633 10.4249C6.05444 10.1505 5.60255 9.91382 5.05382 9.90306C4.73642 9.89768 4.59655 9.71478 4.59117 9.39738C4.58579 8.96162 4.58041 8.52587 4.59117 8.08474C4.62883 6.99267 5.38736 6.24489 6.49557 6.23951C9.49742 6.22876 12.4939 6.22876 15.4957 6.23951C16.6416 6.24489 17.4001 7.01957 17.4109 8.16005C17.4163 8.56891 17.4163 8.967 17.4109 9.37048Z"
+                                                            fill="" />
+                                                        <path
+                                                            d="M6.77539 13.3028C6.5064 13.5072 6.19976 13.5825 5.86622 13.5771C5.14535 13.5771 4.41909 13.5771 3.68208 13.5771V17.2299C3.75201 17.2353 3.82733 17.2407 3.90265 17.2407C4.26308 17.2407 4.61814 17.2353 4.97858 17.246C5.2906 17.2514 5.49503 17.4451 5.49503 17.7033C5.49503 17.9669 5.2906 18.1606 4.97858 18.1606C3.79505 18.166 2.61691 18.166 1.43338 18.1606C1.11598 18.1606 0.916934 17.9669 0.922313 17.7033C0.922313 17.4397 1.12136 17.2514 1.43876 17.246C1.86913 17.2353 2.29413 17.246 2.73526 17.246V13.5825C2.29951 13.5825 1.86375 13.5825 1.43338 13.5825C0.959971 13.5825 0.567255 13.4103 0.282133 13.0284C0.0938453 12.7809 0.00239096 12.4958 0.00239096 12.1892C0.00239096 9.76294 -0.0029887 7.33671 0.00239096 4.9051C0.00239096 4.10891 0.621052 3.49563 1.37958 3.50101C2.14888 3.51177 2.74064 4.11429 2.74602 4.92124C2.7514 6.79874 2.74602 8.67625 2.74602 10.5484V10.8335H3.78429C4.50517 10.8335 5.23142 10.8281 5.9523 10.8389C6.57096 10.8496 7.08203 11.2262 7.25417 11.7803C7.44246 12.3452 7.25955 12.9369 6.77539 13.3028Z"
+                                                            fill="" />
+                                                    </g>
+                                                    <defs>
+                                                        <clipPath id="clip0_79_6683">
+                                                            <rect width="24" height="24" fill="white" />
+                                                        </clipPath>
+                                                    </defs>
+                                                </svg>
+                                                <svg class="roomIcon hide" width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <g clip-path="url(#clip0_160_9307)">
+                                                    <g clip-path="url(#clip1_160_9307)">
+                                                    <path d="M19 11.9212C19 13.3726 19 14.8241 19 16.2755C19.0005 16.5683 18.8755 16.7858 18.612 16.906C18.3619 17.0202 18.1081 16.9855 17.9299 16.781C17.8205 16.6413 17.7491 16.4753 17.7227 16.2993C17.6878 16.104 17.7147 15.8972 17.7147 15.6808H2.28811C2.28811 15.8972 2.29187 16.0991 2.28758 16.3004C2.27953 16.6792 2.001 16.9634 1.64357 16.9623C1.5579 16.962 1.47315 16.9444 1.39433 16.9105C1.3155 16.8767 1.2442 16.8272 1.18463 16.7651C1.12506 16.703 1.07842 16.6296 1.04746 16.549C1.01651 16.4684 1.00187 16.3824 1.0044 16.2961C1.00172 14.7775 0.994741 13.2584 1.00708 11.7394C1.01567 10.6743 1.87595 9.83765 2.95198 9.83494C4.994 9.82953 7.03549 9.83332 9.07752 9.83332C11.6949 9.83332 14.3124 9.83332 16.9301 9.83332C18.1918 9.83332 18.9995 10.6483 19 11.9212Z" fill="#6A6968"/>
+                                                    <path d="M17.0717 4.7609V8.52858H15.1435C15.1435 8.33159 15.1445 8.13839 15.1429 7.94519C15.1386 7.14749 14.5934 6.59549 13.8045 6.59279C13.1954 6.59062 12.5864 6.59062 11.9777 6.59279C11.2 6.59603 10.6499 7.14912 10.6446 7.93004C10.643 8.12486 10.644 8.31914 10.644 8.52533H9.35871V7.99498C9.3571 7.12963 8.82633 6.59333 7.96927 6.59279C7.38001 6.59224 6.79128 6.59116 6.20202 6.59279C5.41204 6.59549 4.8641 7.14641 4.85981 7.94086C4.85874 8.12973 4.85927 8.31806 4.85927 8.52154H2.94068C2.93746 8.45877 2.93155 8.39383 2.93155 8.32888C2.93102 7.13396 2.93102 5.93922 2.93155 4.74466C2.93155 4.2484 3.17878 4.00018 3.67323 4H16.3241C16.8259 4 17.0712 4.25002 17.0717 4.7609Z" fill="#6A6968"/>
+                                                    </g>
+                                                    </g>
+                                                    <defs>
+                                                    <clipPath id="clip0_160_9307">
+                                                    <rect width="20" height="20" fill="white"/>
+                                                    </clipPath>
+                                                    <clipPath id="clip1_160_9307">
+                                                    <rect width="18" height="12.9706" fill="white" transform="translate(1 4)"/>
+                                                    </clipPath>
+                                                    </defs>
+                                                </svg>
+                
+                                                <div class="form-group mb-0 ">
+                                                    <select class="form-control outline_dropdown fs16 p-0 ml-2" id="room_dine_select">
+                                                    </select>
+                                                </div>
+                                            </div>
+                
+                                            <button class="btn secondary_btn mr-2" data-toggle="tooltip" data-placement="top" title="Customer Details" onclick="open_cust_modal()"><span class="material-icons-round  neutral_500"> person</span></button>
+                
+                                            <select id="inv_ncv" data-show-content="true" onchange="inv_ncv_change()" class="form-control create_inv_btn" style="width:auto;">
+                                                <option value="0">Regular</option>
+                                                <option value="2">Complimentary</option>
+                                                <option value="1">No Charge</option>
+                                                <option value="3">Void</option>
+                                            </select>
+                                        </div>
+                
+                                    </div>
+                                    <!--     Kot view items View Section start -->
+                                    <div class="row m-0 flex-grow-1 ">
+                                        <div class="col-12  p-0">
+                                            <table class="table mb-0">
+                                                <thead>
+                                                    <tr>
+                                                        <th scope="col" width="60%" class="subtitle_2 table_header_kot_p neutral_500 table_header">Items </th>
+                                                        <th scope="col" width="25%" class="subtitle_2 table_header_kot_p text-center neutral_500 table_header">Qty x Rate</th>
+                                                        <th scope="col" width="15%" class="subtitle_2  table_header_kot_p text-right table_header neutral_500"> Amount</th>
+                                                    </tr>
+                                                </thead>
+                                            </table>
+                                        </div>
+                                        <div class="col-12 p-0 kot_box_content">
+                                            <table class="table mb-0" id="main_table">
+                                                <thead id="main_table_header" class="kot_header_border hide">
+                                                    <tr>
+                                                        <th scope="row" colspan="3" class="Kot_header_active ">
+                                                            <label class="subtitle_2 text-white line_height_32"><span>New KOT</span></label>
+                                                            <div class="d-inline">
+                                                                <div class="btn-group float-right ml-2 d-flex kot_save_details">
+                                                                    <button type="button" onclick="submitKot()" class="tabindex4 check_save_kot  btn btn-danger d-inline primary_btn primary_btn_small border_none btn btn-sm clk-kot-save">Save</button>
+                                                                    <button type="button" class="btn btn-danger d-inline primary_btn primary_btn_small border_none btn btn-sm dropdown-toggle dropdown-toggle-split"
+                                                                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="sr-only">Toggle Dropdown</span></button>
+                                                                    <div class="dropdown-menu">
+                                                                        <a class="dropdown-item clk-kot-save-prn" href="javascript:void(0);" onclick="submitKot(1)">Save & Print</a>
+                                                                        <a class="dropdown-item" href="javascript:void(0)" onclick="submitKot(2)">Save </a>
+                                                                    </div>
+                                                                </div>
+                                                                <button type="button" class="white_outline_btn d-inline float-right btn btn-sm clk-kot-cancel" id="cancel_kot_id" onclick="cancel_main_kot()">Cancel</button>
+                                                            </div>
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody class="kot_body_active" id="new_kot_wise_details"></tbody>
+                                            </table>
+                                            <div class="row m-0">
+                                                <div class="col-12 p-0" id="kot_wise_table"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                
+                                    <div class="row m-0 w-100  position-relative">
+                                        <div class="container p-0 down_box_show open_invoice_detail_box hide">
+                                            <div class="row expend_box  ">
+                                                <div class="col-sm-12  text-center">
+                                                    <span
+                                                        class="material-icons-outlined amnt_bg_gray down_box_show_key b_top_round cp">keyboard_arrow_down</span>
+                                                </div>
+                                            </div>
+                
+                                            <div class="row m-0  neutral_bg_200  border_b2">
+                                                <div class="col-sm-9 mt-2 inovie_font_custom text-right border_b2">TOTAL AMOUNT</div>
+                                                <div class="col-sm-3 mt-2 inovie_font_custom text-right  border_b2"><label id="total_inv_amount" class="mb-0">0.00</label></div>
+                                                <div class="col-sm-9 inovie_font_custom primary_500 text-right cp border_t2 border_b2" onclick="open_promo_code_modal()">
+                                                    <button class=" btn btn-sm primary_btn total_inv_disc float-right" style="height:24px; font-size:14px;"> Discount / Promo Code </button>
+                                                </div>
+                                                <div class="col-sm-3 inovie_font_custom text-right  border_b2">
+                                                    <input type="hidden" name="total_inv_pct" id="total_inv_pct" value="0">
+                                                    <label id="total_inv_disc" class="mb-0">0.00</label>
+                                                </div>
+                
+                                                <div class="col-sm-9 inovie_font_custom  text-right  border_b2">TOTAL BEFORE TAX</div>
+                                                <div class="col-sm-3 inovie_font_custom text-right  border_b2"><label id="total_b_tax" class="mb-0">0.00</label></div>
+                
+                                                <div class="col-sm-9 inovie_font_custom text-right d-flex align-items-center justify-content-end  border_b2">Taxes 
+                                                    <button class="icon_button ml-2 btn-sm outline_btn border-0" data-toggle="modal" data-target="#taxes_display">
+                                                        <span class="material-icons-outlined icon_font_20 neutral_500">info</span>
+                                                    </button>
+                                                </div>
+                                                <div class="col-sm-3 inovie_font_custom text-right  border_b2"><label id="take_sgst_val" class="mt-1 mb-0">0.00</label></div>
+                                                <div class="col-9 subtitle_1_lg neutral_800  pt-2 pb-2 text-right ">Grand Total</div>
+                                                <div class="col-3 subtitle_1_lg neutral_800  pt-2 pb-2 text-right grand_total">00</div>
+                                            </div>
+                                        </div>
+                                        <div class="container position-relative up_box_show amount_box_abs" style="display: block !important;">
+                                            <div class="row expend_box">
+                                                <div class="col-sm-12 text-center">
+                                                    <span class="material-icons-outlined neutral_bg_200 amnt_bg_gray up_box_show_key b_top_round cp">expand_less</span>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-12 p-0 w-100">
+                                                    <div class="total_amount_row neutral_bg_200 px-3 py-2 w-100">
+                                                        <p class="subtitle_1_lg neutral_800 text-right"> Grand Total</p>
+                                                        <p class="subtitle_1_lg neutral_800 grand_total text-right" style="width:50%;">00</p>
+                                                        <input type="hidden" name="grand_total" id="grand_total" value="0">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="container position-relative">
+                                            <div class="invoice-bottom row m-0">
+                                                <div class="col-12 w-100 mt-2 mb-0 pl-0 pr-2">
+                                                    <div class="row m-0 event">
+                                                        <div class="col-12 d-flex x_scrolling p-0 " id="q_payment_rcpt" style="white-space: nowrap; width:100px; flex-wrap: nowrap">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 w-100 mt-2 mb-2 px-0">
+                                                    <div class="row">
+                                                        <div class="col d-flex pr-0">
+                                                            <button class="btn outline_btn create_inv_btn  ml-0" data-toggle="tooltip" data-placement="top" title="Printer Setting" onclick="openPrinterSettingModel();"> 
+                                                                <span class="material-icons-round neutral_500"> print </span>
+                                                            </button>
+                                                            <button class="btn outline_btn create_inv_btn ml-2" data-toggle="tooltip" data-placement="top" title="Multiple Receipt Collection" id="multi_payment_id" onclick="open_modal_rcpt_modal()"> 
+                                                                <span class="material-icons-round neutral_500">account_balance_wallet</span>
+                                                            </button>
+                
+                                                            <button class="btn outline_btn create_inv_btn ml-2" data-toggle="tooltip" data-placement="top" title="Discount / Promo Code" onclick="open_promo_code_modal()">
+                                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="#6A6968" xmlns="http://www.w3.org/2000/svg">
+                                                                    <g clip-path="url(#clip0_940_76845)">
+                                                                        <path d="M21.8796 13.8915C21.6429 13.3966 21.4008 12.8962 21.1533 12.4067C21.0081 12.1269 21.0134 11.8687 21.1587 11.589C21.4008 11.1209 21.6267 10.6421 21.8581 10.1633C22.3961 9.06584 22.0517 8.0114 20.9758 7.43576C20.5024 7.18291 20.0343 6.92468 19.5555 6.68259C19.2704 6.54272 19.1305 6.32215 19.0821 6.0155C18.996 5.46676 18.9046 4.91264 18.7916 4.36928C18.5549 3.218 17.6511 2.59395 16.489 2.77148C15.9457 2.85218 15.3969 2.9275 14.8536 3.00819C14.5954 3.04585 14.3748 2.97591 14.1865 2.793C13.7776 2.38952 13.3688 1.99141 12.9491 1.59869C12.1099 0.797098 11.0017 0.802478 10.1624 1.59869C9.75895 1.98603 9.35546 2.368 8.95737 2.7661C8.74218 2.98667 8.4947 3.05123 8.19343 3.00281C7.65007 2.91674 7.10672 2.83066 6.55798 2.77148C5.36905 2.63699 4.51366 3.27718 4.30385 4.46074C4.20701 4.98796 4.11555 5.51518 4.02947 6.04778C3.98106 6.33829 3.84655 6.54272 3.57757 6.68259C3.08801 6.93006 2.60383 7.19367 2.11427 7.4519C1.07059 8.0114 0.72628 9.06584 1.23736 10.131C1.47407 10.626 1.71617 11.1209 1.96364 11.6159C2.09813 11.8795 2.09813 12.1269 1.96364 12.3959C1.71079 12.8909 1.4687 13.3966 1.2266 13.8969C0.72628 14.9459 1.07059 15.995 2.08737 16.5437C2.56617 16.802 3.04498 17.0602 3.52916 17.3023C3.82505 17.4476 3.98106 17.6735 4.02947 17.9963C4.11017 18.5397 4.20701 19.083 4.3146 19.621C4.55132 20.783 5.46049 21.4071 6.6333 21.2242C7.17665 21.1381 7.7254 21.0682 8.26875 20.9875C8.52161 20.9498 8.73141 21.0197 8.91432 21.1973C9.24788 21.5254 9.59219 21.8375 9.91496 22.171C10.313 22.5799 10.7542 22.9027 11.3298 22.9995H11.7602C12.3412 22.908 12.7824 22.5799 13.1751 22.171C13.4871 21.8482 13.826 21.547 14.1435 21.2295C14.3533 21.0197 14.5954 20.9498 14.8859 20.9982C15.4292 21.0843 15.9726 21.165 16.5213 21.2349C17.7156 21.3802 18.5818 20.7292 18.797 19.5403C18.8938 19.0131 18.9853 18.4859 19.066 17.9533C19.1144 17.6627 19.2543 17.4583 19.5232 17.3238C20.0182 17.071 20.5131 16.8074 21.0027 16.5437C22.041 15.9842 22.3799 14.9406 21.8796 13.8915ZM9.03806 6.28987C10.313 6.30063 11.3513 7.34969 11.346 8.6247C11.3406 9.89971 10.2969 10.938 9.01654 10.938C7.72539 10.938 6.69247 9.88895 6.69785 8.5978C6.70861 7.32279 7.76305 6.27911 9.03806 6.28987ZM7.92444 16.5276C7.76844 16.6836 7.61241 16.8235 7.37032 16.8127C7.12285 16.8074 6.92918 16.6998 6.81083 16.4792C6.69248 16.2479 6.70862 16.0219 6.85925 15.8121C6.90767 15.7422 6.97223 15.683 7.03139 15.6238C9.74282 12.9124 12.4542 10.201 15.171 7.48418C15.5314 7.12912 15.8973 7.0807 16.1824 7.36045C16.4675 7.6402 16.4299 8.01678 16.0748 8.37185C13.3634 11.094 10.6412 13.8108 7.92444 16.5276ZM14.0897 17.7112C12.8146 17.7058 11.771 16.6567 11.771 15.3817C11.771 14.1013 12.8093 13.063 14.0897 13.063C15.3754 13.063 16.4083 14.0906 16.4137 15.3763C16.4245 16.6567 15.37 17.7165 14.0897 17.7112Z" fill="" />
+                                                                        <path d="M15.1495 15.3939C15.1388 15.9803 14.6707 16.4375 14.0897 16.4322C13.5087 16.4322 13.0406 15.9641 13.0406 15.3831C13.0406 14.8075 13.5141 14.3287 14.0897 14.3287C14.6707 14.3233 15.1603 14.8182 15.1495 15.3939Z" fill="" />
+                                                                        <path d="M10.0766 8.63569C10.0658 9.21133 9.58164 9.68475 9.01138 9.67937C8.43574 9.66861 7.96232 9.18443 7.9677 8.61418C7.97308 8.02778 8.45188 7.55973 9.04366 7.57049C9.6193 7.57587 10.0874 8.06005 10.0766 8.63569Z" fill="" />
+                                                                    </g>
+                                                                    <defs>
+                                                                        <clipPath id="clip0_940_76845">
+                                                                            <rect width="24" height="24" fill="white" />
+                                                                        </clipPath>
+                                                                    </defs>
+                                                                </svg>                
+                                                            </button>
+                                                        </div>
+                                                        <div class="col-auto pl-2">
+                                                            <div class="btn-group  w-100 float-right ml-2 d-flex new-inv">
+                                                                <button type="button" class="tabindex5 check_save_inv create_inv_btn btn btn-danger w-100 d-flex primary_btn p-2 border_none btn btn-sm create_invoice_cls clk-inv-save">Generate Invoice</button>
+                                                                <button type="button" class="create_inv_btn btn btn-danger primary_btn  border_none d-flex btn btn-sm dropdown-toggle dropdown-toggle-split" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                                    <span class="sr-only">Toggle Dropdown</span>
+                                                                </button>
+                                                                <div class="dropdown-menu">
+                                                                    <a class="dropdown-item vw-tt-dr clk-inv-save-prn" href="javascript:void(0);" onclick="createInvoice(1)">Generate & Print Invoice</a>
+                                                                    <a class="dropdown-item vw-tt-dr" href="javascript:void(0);" onclick="createInvoice(2)">Generate Invoice </a>
+                                                                    <a class="dropdown-item vw-tt-sk clk-inv-save-prn" href="javascript:void(0);" onclick="submitInvoice(1)">Generate & Print Invoice</a>
+                                                                    <a class="dropdown-item vw-tt-sk" href="javascript:void(0);" onclick="submitInvoice(2)">Generate Invoice </a>
+                                                                </div>
+                                                            </div>
+                                                            <div class="btn-group w-100 float-right ml-2 d-flex edit-inv">
+                                                                <button type="button" class="check_save_inv create_inv_btn btn btn-danger w-100 d-flex primary_btn  border_none btn btn-sm clk-inv-save" id="update_inv_btn" onclick="updateInvoice()">Update Invoice</button>
+                                                            </div>
+                                                        </div>
+                
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Kot view items View Section end -->
+                                </div>
+                                <!-- KOT View end -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sales-inv-container" style="display:none">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="header">
+                                <div class="title">
+                                    <span class="title-value">Pending Collection</span>
+                                </div>
+                                <div class="amount">
+                                    <span class="material-icons cls-pen-inv-btn icon-box red-box p-1 cp">close</span>
+                                </div>
+                            </div>
+                            <div class="body">
+                                <table class="table pen-inv-table" id="sales_inv_table">
+                                    <thead>
+                                        <tr role="row">
+                                            <th width="15%" class="">Date</th>
+                                            <th width="13%" class="">Invoice&nbsp;No</th>
+                                            <th width="10%" class="">Table</th>
+                                            <th width="" class="">Guest</th>
+                                            <th width="12%" class="text-right">Net&nbsp;Amt</th>
+                                            <th width="15%" class="text-right">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="6" class="text-center">No data available in table</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="col-auto pl-2 position-relative" style="width: 260px;min-height: calc(100vh - 70px);max-height: calc(100vh - 70px);">
+                <div class="card onoff-scrn card-box-shdw mb-3 px-3 h-100">
+                    <div class="card-header bg-trans px-0 pb-2">
+                        <div class="row">
+                            <div class="col-12">
+                                <p class="captain_lg mb-1">Today<span class="material-icons-outlined cp float-right rldOMS">sync</span></p>
+                                <h5 class="mb-0" id="omsDate"></h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 pb-1"> 
+                        <div class="dash-static-btn ts-btn cp">   
+                        <div class="row">
+                            <div class="col pr-2">
+                                <div class="card_headline mb-0" id="ttl_sales">₹0.00</div>
+                                <div class="captain_lg ng500 mb-0 text-capitalize">Total Sales</div>
+                            </div>
+                            <div class="col-auto pl-0 d-flex justify-start align-items-center">
+                                <div class="avatar w-56 no-shadow">
+                                    <img src="./assets/images/rs_green_icn.svg" width="30" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="pt-2 pb-1"> 
+                        <div class="dash-static-btn noi-btn cp"> 
+                            <div class="row">
+                                <div class="col pr-2">
+                                    <div class="card_headline mb-0" id="no_of_inv">0</div>
+                                    <div class="captain_lg ng500 mb-0 text-capitalize">No of Invoice</div>
+                                </div>
+                                <div class="col-auto pl-2 d-flex justify-start align-items-center">
+                                    <div class="avatar w-56 no-shadow">
+                                        <img src="./assets/images/no_inv_icn.svg" width="30" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>                       
+                    <div class="pt-2 pb-1"> 
+                        <div class="dash-static-btn tc-btn cp">   
+                            <div class="row">
+                                <div class="col pr-2">
+                                    <div class="card_headline mb-0" id="ttl_clct">₹0.00</div>
+                                    <div class="captain_lg ng500 mb-0 text-capitalize">Total Collection</div>
+                                </div>
+                                <div class="col-auto pl-0 d-flex justify-start align-items-center">
+                                    <div class="avatar w-56 no-shadow">
+                                        <img src="./assets/images/ttl_clct_icn.svg" width="30" alt="">
+                                    </div>
+                                </div>
+                            </div>     
+                        </div>                                                                       
+                    </div>
+
+                    <div class="pt-2 pb-2"> 
+                        <div class="dash-static-btn pc-btn pen-inv-btn cp">   
+                            <div class="row">
+                                <div class="col pr-2">
+                                    <div class="subtitle_1_lg mb-0" id="pnd_clct">₹0.00</div>
+                                    <div class="captain_lg ng500 mb-0 text-capitalize">Pending Collection</div>
+                                </div>
+                                <div class="col-auto pl-0 d-flex justify-start align-items-center">
+                                    <div class="avatar w-56 no-shadow">
+                                        <img src="./assets/images/Pending_Invoice_ud.svg" width="30" alt="">
+                                    </div>
+                                </div>
+                            </div>     
+                        </div>                                                                       
+                    </div>
+
+                    <div class="py-2 collection-card"> 
+                        <div id="ttlClctChart" class="row"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal-section">
+        <!-- Special instruction Modal-->
+        <div class="modal" id="spinstModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title" id="">Item Additional Information </h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12 mt-0 mb-3">
+                                <p id="itemnametop" class="subtitle_1 p-2 primary_bg_50 border_r_4 neutral_700"></p>
+                            </div>
+                            <div class="col-12 mb-2 pt-3 border_t">
+                                <label class="subtitle_2 neutral_700  w-100">Add Special Instruction</label>
+                            </div>
+                            <div class="col-12  mb-2">
+                                <input type="hidden" id="spinst_array_list_copy" class="form-control">
+                                <input type="hidden" id="spinst_array_list_id" class="form-control">
+                                <form action="">
+                                    <input class="form-control input_box_custom" id="spinst_array_list" type="text"
+                                        placeholder="Medium,Spicy,Normal">
+                                </form>
+                            </div>
+                            <div class="col-12 mt-2 mb-3 ">
+                                <div id="sp_inst_data">
+                                </div>
+                            </div>
+
+                            <div class="col-8 pt-3 border_t d-flex">
+                                <input type="button" id="rncv_2" class="btn p-2 cp"
+                                    style="border-radius:4px 0px 0px 4px;padding:9px; margin-right:5px;" value="Complimentary"
+                                    onclick="udtItemNCVChip(2)">
+
+                                <input type="button" id="rncv_3" class="btn p-2 cp"
+                                    style="border-radius:0px 4px 4px 0px; padding:9px; margin-right:5px;" value="Void"
+                                    onclick="udtItemNCVChip(3)">
+                            </div>
+                            <div class="col-4 pt-3 border_t d-flex align-item-center">
+
+                                <div>
+                                    <p class="captain_lg neutral_400 inner_label_text">Rate</p>
+                                    <input type="text"
+                                        class="form-control inner_label_input input_box_custom  only-numeric" maxlength="10"
+                                        id="d_amt" name="d_amt" value="">
+                                </div>
+
+                            </div>
+                            <div class="">
+                                <input type="hidden" class="btn btn-sm" id="o_d_amt" name="o_d_amt" value="0">
+                                <input type="hidden" class="btn btn-sm" id="rncv_id" name="rncv_id" value="0">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn outline_btn" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn primary_btn " onclick="save_inst_list()"
+                            data-dismiss="modal">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Special instruction Modal-->
+                
+        <!-- Customer Details modal-->
+        <div class="modal" id="customer_details" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Customer Details</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="customer_mobile" class="input_box_label">Mobile no</label>
+                                    <input type="text" class="form-control input_box_custom only-numeric" maxlength="10" id="customer_mobile" name="customer_mobile" placeholder="Mobile no" tabindex="1">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label class="input_box_label">Customer name</label>
+                                    <input type="text" class="form-control input_box_custom" id="customer_name" name="customer_name" placeholder="Customer name" tabindex="2">
+                                </div>
+                            </div>
+                            <div class="col-6 pr-2">
+                                <div class="form-group">
+                                    <label class="input_box_label">No of Person</label>
+                                    <input type="number" class="form-control input_box_custom only-numeric" min="1" minlength="1" value="1" id="total_person" name="total_person" placeholder="No of person" tabindex="3">
+                                </div>
+                            </div>
+                            <div class="col-6 pl-2">
+                                <div class="form-group">
+                                    <label for="customer_gst" class="input_box_label">GST no</label>
+                                    <input type="text" class="form-control input_box_custom" maxlength="15" id="customer_gst" name="customer_gst" placeholder="GST no" tabindex="4">
+                                </div>
+                            </div>
+
+                            <div class="col-12" id="cust_add_fields">
+                                <div class="form-group">
+                                    <label class="input_box_label">Customer Address</label>
+                                    <input type="text" class="form-control input_box_custom" id="customer_address" name="customer_address" placeholder="Customer Address" tabindex="5">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn outline_btn" data-dismiss="modal" tabindex="6">Close</button>
+                        <button type="button" class="btn primary_btn" data-dismiss="modal" tabindex="7">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Customer Details modal-->
+         
+        <!--  Mutli Payment Modal Order -->
+        <div class="modal right" id="multipayment_model" tabindex="-1" role="dialog"
+            aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-500" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Receipt Collection</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12 mb-2 ">
+                                <div class="online_order_box border_r_4 border p-2  white_bg">
+                                    <div class="row">
+                                        <div class="col d-flex align-items-center  ">
+                                            <p class="subtitle_1 neutral_700">#<span id="cust_invoice_no"></span></p>
+                                            <!--<div class="rooms_box ml-2">-->
+                                            <!--    <p class="body_2 "><span id="tab_type_val">Room No </span>: <span class="subtitle_2 line_16px ml-1" id="tab_type_no"></span></p>-->
+                                            <!--</div>-->
+                                        </div>
+                                        <div class="col-auto d-flex align-items-center justify-content-end ">
+                                            <p class="body_2 neutral_600 d-flex align-items-center border_r pl-2 pr-2"> <span
+                                                    class="material-icons-round neutral_500 icon_font_16 mr-1"> calendar_today
+                                                </span> <span id="date_val"></span></p>
+                                            <p class="body_2 neutral_500 d-flex align-items-center  pl-2 r-2"> <span
+                                                    class="material-icons-outlined neutral_500 icon_font_16 mr-1"> watch_later
+                                                </span> <span id="time_val"></span></p>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-6 mt-2 d-flex align-items-center ">
+                                            <p class="body_2 neutral_600 d-flex align-items-center"> <span
+                                                    class="material-icons-outlined neutral_500 icon_font_16 mr-1"> person
+                                                </span> <span id="rcpt_cust_name"></span></p>
+                                        </div>
+                                        <div class="col-6 mt-2 d-flex align-items-center justify-content-end">
+                                            <p class="body_2 neutral_500  pl-2 ">Amount: ₹<span
+                                                    class="neutral_700 subtitle_2 mr-1" id="receipt_total_amt"></span></p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-4 mt-1 modal_min_h ">
+                                <div class="row m-0 border_r_4 white_bg y_scrolling" id="rcpt_ch_sl_box">
+                                    <div class="w-100 receipt_box active p-2  ">
+                                        <p class="subtitle_2 neutral_700 text_1_line_overflow">Cash</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-8 mt-1 pl-0 y_scrolling" id="rcpt_ch_body">
+                            </div>
+                        </div>
+                        <div class="position-absolute fixed-bottom" style="overflow: hidden;">
+                            <div class="row mt-2">
+                                <div class="col-12">
+                                    <div class=" row m-0  neutral_bg_50  receipt_row"
+                                        style="background:#f8f8f7 !important; border:none !important;">
+                                        <div class="col-8">
+                                            <p class="subtitle_1 neutral_700 line_height_36">Remaining Amount</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <p class="headline_6 text-right neutral_700 line_height_36" id="rcpt_rmg_amt"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <div class="col-auto px-0">
+                             <button type="button" id="free_table_id" class="btn info_btn after_order btn-activate" onclick="freeTable()">Free Table</button>
+                            <!-- <button type="button" id="dis_inv_btn" class="btn info_btn after_order d-flex align-items-center hide" onclick="view_inv_pymt_mdl()"><span class="material-icons-outlined material-icons-sm cp">visibility</span>&nbsp;View Invoice</button> -->
+                        </div>
+                        <div class="col d-flex justify-content-end px-0" style="gap: 8px;">
+                            <input type="hidden" id="cust_order_id" name="cust_order_id" value="0">
+                            <input type="hidden" id="cust_table_id" name="cust_table_id" value="0">
+                            <input type="hidden" id="cust_inv_id" name="cust_inv_id" value="0">
+                            <input type="hidden" id="onlineMode" name="onlineMode" value="0">
+                            <button type="button" class="btn outline_btn" data-dismiss="modal">Close</button>
+                            <button type="button" class="btn primary_btn before_order" data-dismiss="modal">Settle</button>
+                            <button type="button" class="btn primary_btn after_order" onclick="updateInvoiceRcpt()">Settle</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--  Close Mutli Payment Modal Order -->
+
+        <!-- Discount/Promo code Modal  -->
+        <div class="modal right" id="promo_code_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+            aria-hidden="true">
+            <div class="modal-dialog " style="margin: 0px;" role="document">
+                <div class="modal-content " style="min-height: 100vh;  max-height: 100vh;">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Promo Code</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body promo_body">
+                        <div class="row">
+                            <div class="col-12">
+                                <form class="form-inline my-2 w-100 my-lg-0">
+                                    <div class="form-outline d-flex w-100 align-items-center m-0 search_border pl-3 pr-3">
+                                        <span class="material-icons-round neutral_500">
+                                            search
+                                        </span>
+                                        <input type="search" id="form1"
+                                            class="form-control search_box search_items_promocode " placeholder="Search"
+                                            aria-label="Search" />
+                                        <span
+                                            class="material-icons-outlined search_close neutral_400 icon_font_20 close_btn hide">
+                                            close
+                                        </span>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="col-12">
+                                <div class="card mt-2 ">
+                                    <div class="card-header neutral_bg_100">
+                                        <input type="radio" id="cust_disc_id" name="radio-group"
+                                            onchange="change_coupon_code_custom()" checked>
+                                        <label for="cust_disc_id" class="subtitle_1 neutral_700">Special Discount</label>
+                                    </div>
+                                    <div class="card-body pt-2 pb-2">
+                                        <div class="row m-0">
+                                            <div class=" col-8 pl-0 d-flex align-items-center">
+                                                <p class="subtitle_2 text_ver d-flex align-items-center">
+                                                    <input type="radio" id="cust_disc_1" name="cust_disc"
+                                                        onchange="change_coupon_code_custom()" checked>
+                                                    <label for="cust_disc_1" class="subtitle_2 neutral_600">Fix</label>
+                                                </p>
+                                                <p class="subtitle_2 ml-3 text_ver d-flex align-items-center">
+                                                    <input type="radio" id="cust_disc_2" name="cust_disc"
+                                                        onchange="change_coupon_code_custom()">
+                                                    <label for="cust_disc_2" class="subtitle_2 neutral_600">Percentage</label>
+                                                </p>
+                                            </div>
+                                            <div class=" col-4 pr-0 ">
+                                                <input type="text" class="form-control input_box_custom decimal-validation"
+                                                    id="promo_amt_val" placeholder="Amount" value="0">
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12" id="promo_code_list">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn outline_btn" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn primary_btn" onclick="apply_promo_code()">Apply</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Discount/Promo code Modal  -->
+
+        <!-- Day end Statstic Data Modal-->
+        <div class="modal fade" id="day_end_static_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" style="display: none;" aria-hidden="true">
+            <div class="modal-dialog  modal-dialog-centered modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button type="button" class="close neutral_600" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="d-flex justify-content-center">
+                        <div class="waiter-image-container">
+                            <img src="./assets/images/dayend-captain.png" alt="Waiter Warning" width="100%">
+                        </div>
+                    </div>
+                    <div class="modal-body text-center pb-4">
+                        <h5 class="day-end-heading primary_500 mb-8">Oops! You can't close the day yet.</h5>
+
+                        <div class="day-end-content">
+                            <p class="body_2_b primary_500 mb-4">There are still some tasks to finish before ending the day.</p>
+                            <div class="text-left mb-4">
+                                <div class="task-list-item body_2_b primary_500 mb-2">
+                                    Active Tables - You must Close it.
+                                </div>
+                                <div class="task-list-item body_2_b primary_500">
+                                    Unsettled Invoices - You should Settle it <span class="status-optional primary_500">(Optional)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Status Cards -->
+                        <div class="row justify-content-center">
+                            <!-- Running Orders Card -->
+                            <div class="pr-2">
+                                <div class="border border_r_7 p-3  day-end-card">
+                                    <div class="icon-circle-container">
+                                        <img src="./assets/images/dinein-tbl.svg" alt="Icon" width="24" height="24">
+                                    </div>
+                                    <div class="card-content-wrapper">
+                                        <p class="count-number" id="running_tables_id">0</p>
+                                        <p class="end-day-card-subtitle primary_500 text-center">Running Orders</p>
+                                        <button class="order-view-action-btn primary_bg_500 white_color" data-dismiss="modal">View Orders</button>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <!-- Unsettled Invoices Card -->
+                            <div class="pl-2">
+                                <div class="border border_r_7 p-3  day-end-card">
+                                    <div class="icon-circle-container">
+                                        <img src="./assets/images/invoice-icn.svg" alt="Free Table" width="24" height="24">
+                                    </div>
+                                    <div class="card-content-wrapper">
+                                        <p class="count-number" id="pending_invs_id">0</p>
+                                        <p class="end-day-card-subtitle primary_500 text-center">Unsettled Invoices</p>
+                                        <button class="order-view-action-btn primary_bg_500 white_color settle-btn" onclick="openPendingCollection();" data-dismiss="modal">Settle Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Day end Statstic Data Modal-->
+
+        <!-- Day end POS List Modal-->
+        <div class="modal fade" id="day_end_pos_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title" id="exampleModalLongTitle">POS Device Still Active </h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                    <div class="row m-0">
+                            <p class="subtitle_1 neutral_600">Please sync and turn off  POS device before ending the day.</p>
+                            <div class="col-12 p-0 mt-3 border_r_8 pos_list">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Day end POS List Modal-->
+        <!-- Day end Offline Modal-->
+        <div class="modal fade" id="day_end_offline_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title" id="exampleModalLongTitle">Oops! Offline Mode</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                    <div class="row m-0">
+                            <p class="subtitle_1 primary_500 text-center">Please switch to online mode and sync all invoices before ending the day.</p>
+                            <div class="col-12 p-0 mt-3 border_r_8 pos_list">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Day end Offline Modal-->
+
+        <!-- Day Closed Details Modal-->
+        <div class="modal modal-filter fade" id="day_end_details_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" role="document" style="width: 400px;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <div>
+                            <h5 class="modal-title fs18 fw500" id="exampleModalLongTitle">Day End Summary <span class="material-icons ml-1"><img width="24" src="./assets/images/check-round.png"></span></h5>
+                            <p class="d-flex align-items-center neutral_500"><span class="material-icons fs22 pr-1">calendar_month</span><span class="crnt-oms-date"></span></p>
+                        </div>                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="card card-de mb-2">
+                            <div class="card-header white_bg p-0" id="salesSummaryHeading">
+                                <div class="w-100 d-flex justify-content-between align-items-center px-3 py-2 collapse-trigger collapsed" 
+                                    data-toggle="collapse" 
+                                    data-target="#salesSummaryCollapse" 
+                                    aria-expanded="true" 
+                                    aria-controls="salesSummaryCollapse"
+                                    role="button">
+                                    <span class="fs16 fw600 ng900">Sales</span>
+                                    <span class="fs16 fw700 ng900 d_total_Sales">₹00</span>
+                                </div>
+                            </div>
+                        
+                            <div id="salesSummaryCollapse" class="collapse" aria-labelledby="salesSummaryHeading">
+                                <div class="card-body p-0">
+                                    <table class="table mb-0">
+                                        <tbody>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Invoices</td>
+                                                <td class="de-price text-right d_no_of_inv">000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Items</td>
+                                                <td class="de-price text-right d_no_of_itm">0000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Total Discount</td>
+                                                <td class="de-price text-right d_total_dis">₹00,000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Total Tax</td>
+                                                <td class="de-price text-right d_total_tax">₹0,000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Free Items</td>
+                                                <td class="de-price text-right d_free_items">00</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Foot Fall</td>
+                                                <td class="de-price text-right d_foot_fall">00</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card card-de mb-2">
+                            <div class="card-header white_bg p-0" id="collectionHeading">
+                                <div class="w-100 d-flex justify-content-between align-items-center px-3 py-2 collapse-trigger collapsed" 
+                                    data-toggle="collapse" 
+                                    data-target="#collectionCollapse" 
+                                    aria-expanded="true" 
+                                    aria-controls="collectionCollapse"
+                                    role="button">
+                                    <span class="fs16 fw600 ng900">Collection</span>
+                                    <span class="fs16 fw700 ng900 d_total_Sales">₹00</span>
+                                </div>
+                            </div>
+                        
+                            <div id="collectionCollapse" class="collapse" aria-labelledby="collectionHeading">
+                                <div class="card-body p-0">
+                                    <table class="table mb-0">
+                                        <tbody id="collection_body">
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="pendingCollectionCard" class="card card-de mb-2 pc-btn cp" data-dismiss="modal">
+                            <div class="card-header white_bg ng900 p-0">
+                                <div id="pendingCollectionHeading" class="w-100 border-r-4 d-flex justify-content-between align-items-center px-3 py-2 collapsed">
+                                    <span class="fs16 fw600">Pending Collection</span>
+                                    <span class="fs16 fw700 d_tot_pen_collection">₹00</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="purchaseDECard" class="card card-de mb-2">
+                            <div class="card-header white_bg p-0" id="purchaseHeading">
+                                <div class="w-100 d-flex justify-content-between align-items-center px-3 py-2 collapse-trigger collapsed" 
+                                    data-toggle="collapse" 
+                                    data-target="#purchaseCollapse" 
+                                    aria-expanded="true" 
+                                    aria-controls="purchaseCollapse"
+                                    role="button">
+                                    <span class="fs16 fw600 ng900">Purchase</span>
+                                    <span class="fs16 fw700 ng900 d_tot_purchase">₹00</span>
+                                </div>
+                            </div>
+                        
+                            <div id="purchaseCollapse" class="collapse" aria-labelledby="purchaseHeading">
+                                <div class="card-body p-0">
+                                    <table class="table mb-0">
+                                        <tbody>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Invoices</td>
+                                                <td class="de-price text-right d_tot_purchase">₹00,000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Items</td>
+                                                <td class="de-price text-right d_no_of_purchase">0</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Total Discount</td>
+                                                <td class="de-price text-right d_tot_purchase_rtn">₹00,000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">Total Tax</td>
+                                                <td class="de-price text-right d_no_of_purchase_rtn">0</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="expenseDECard" class="card card-de mb-2">
+                            <div class="card-header white_bg p-0" id="expenseHeading">
+                                <div class="w-100 d-flex justify-content-between align-items-center px-3 py-2 collapsed">
+                                    <span class="fs16 fw600 ng900">Expense</span>
+                                    <span class="fs16 fw700 ng900 tot_expense">₹00,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="consumptionDECard" class="card card-de mb-2">
+                            <div class="card-header white_bg p-0" id="consumptionHeading">
+                                <div class="w-100 d-flex justify-content-between align-items-center px-3 py-2 collapse-trigger collapsed" 
+                                    data-toggle="collapse" 
+                                    data-target="#consumptionCollapse" 
+                                    aria-expanded="true" 
+                                    aria-controls="consumptionCollapse"
+                                    role="button">
+                                    <span class="fs16 fw600 ng900">Consumption</span>
+                                    <span class="fs16 fw700 ng900 d_tot_consum">₹00,000</span>
+                                </div>
+                            </div>
+                        
+                            <div id="consumptionCollapse" class="collapse" aria-labelledby="consumptionHeading">
+                                <div class="card-body p-0">
+                                    <table class="table mb-0">
+                                        <tbody>
+                                            <tr>
+                                                <td class="de-text" scope="row">Total Consumption</td>
+                                                <td class="de-price text-right d_tot_consum">₹00,000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Issue Items</td>
+                                                <td class="de-price text-right d_no_of_issue_item">0</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="de-text" scope="row">No of Issue Vouchers</td>
+                                                <td class="de-price text-right d_no_of_issue_vch">0</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>     
+                    </div>
+                    <div class="modal-footer border-0">
+                        <div class="w-100">
+                            <div class="form-group mt-2">
+                                <label for="new_oms_date"  class="input_box_label">Select Next Opening Date</label>
+                                <input type="date" class="form-control input_box_custom only-numeric" id="new_oms_date" name="new_oms_date" placeholder="" tabindex="1">
+                            </div>
+                            <div class="card card-de mb-2 p-3">
+                                <div class="custom-control custom-checkbox p-0">
+                                    <input class="checkbox-input mod-opt-cb mod-noty" id="generateDSRCheckbox" type="checkbox">
+                                    <label class="checkbox p-0 neutral_700 mb-0" for="generateDSRCheckbox" style="background-color: #fff !important;">
+                                        <span><svg width="12" height="10"><use xlink:href="#check"></use></svg></span>
+                                        <span class="">Generate and Download Daily Sales Report (DSR)</span>
+                                    </label>
+                                </div>
+
+                                <div id="downloadOptions" class="pl-4 mt-2" style="display: hide;"> <!-- Indent these options -->
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="dsrFormat" id="dsrPdf" value="pdf" checked>
+                                        <label class="form-check-label" for="dsrPdf">PDF</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="dsrFormat" id="dsrExcel" value="excel">
+                                        <label class="form-check-label" for="dsrExcel">Excel</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="dsrFormat" id="dsrBoth" value="both">
+                                        <label class="form-check-label" for="dsrBoth">Both</label>
+                                    </div>
+                                </div>
+                            </div>   
+                            <button type="button" class="btn primary_btn w-100 day_end_p_btn" onclick="dayEnd()">
+                                <svg class="mr-2" width="20" height="20" viewBox="0 0 51 53" fill="#ffffff"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M27.6112 30.2578V33.3539H23.3892V30.2578C23.3892 29.6979 23.6116 29.1609 24.0075 28.7651C24.4034 28.3692 24.9403 28.1468 25.5002 28.1468C26.0601 28.1468 26.597 28.3692 26.9929 28.7651C27.3888 29.1609 27.6112 29.6979 27.6112 30.2578ZM50.8323 21.9545V44.3311C50.9959 45.4781 50.8903 46.6475 50.5238 47.7466C50.1574 48.8457 49.54 49.8444 48.7208 50.6637C47.9015 51.483 46.9028 52.1003 45.8037 52.4667C44.7046 52.8332 43.5352 52.9388 42.3882 52.7752H8.61213C7.46513 52.9388 6.29579 52.8332 5.19667 52.4667C4.09755 52.1003 3.09883 51.483 2.27957 50.6637C1.46031 49.8444 0.843005 48.8457 0.476524 47.7466C0.110044 46.6475 0.00444916 45.4781 0.1681 44.3311V21.9545C0.1681 21.8436 0.189941 21.7338 0.232376 21.6313C0.274811 21.5289 0.337009 21.4358 0.415419 21.3574C0.493829 21.279 0.586916 21.2168 0.689363 21.1743C0.791811 21.1319 0.901613 21.1101 1.0125 21.1101H49.9879C50.0987 21.1101 50.2085 21.1319 50.311 21.1743C50.4134 21.2168 50.5065 21.279 50.5849 21.3574C50.6633 21.4358 50.7255 21.5289 50.768 21.6313C50.8104 21.7338 50.8323 21.8436 50.8323 21.9545ZM33.9442 37.1537C34.0492 36.4105 33.8971 35.6537 33.5132 35.0087C33.1293 34.3638 32.5366 33.8693 31.8332 33.6072V30.2578C31.8332 28.5781 31.166 26.9673 29.9783 25.7796C28.7906 24.592 27.1798 23.9247 25.5002 23.9247C23.8206 23.9247 22.2097 24.592 21.0221 25.7796C19.8344 26.9673 19.1672 28.5781 19.1672 30.2578V33.6072C18.4664 33.8688 17.8757 34.3611 17.492 35.0031C17.1083 35.6451 16.9546 36.3986 17.0562 37.1396V43.0505C16.9823 43.5667 17.0296 44.093 17.1944 44.5877C17.3593 45.0824 17.6371 45.5319 18.0058 45.9006C18.3745 46.2694 18.824 46.5471 19.3188 46.712C19.8135 46.8768 20.3398 46.9242 20.856 46.8503H30.1444C30.6606 46.9242 31.1869 46.8768 31.6816 46.712C32.1763 46.5471 32.6259 46.2694 32.9946 45.9006C33.3633 45.5319 33.6411 45.0824 33.8059 44.5877C33.9707 44.093 34.0181 43.5667 33.9442 43.0505V37.1537ZM42.3882 6.33302H38.8699V2.11101C38.8699 1.55113 38.6475 1.01419 38.2516 0.618299C37.8557 0.222409 37.3188 0 36.7589 0C36.199 0 35.6621 0.222409 35.2662 0.618299C34.8703 1.01419 34.6479 1.55113 34.6479 2.11101V6.33302H16.3525V2.11101C16.3525 1.55113 16.1301 1.01419 15.7342 0.618299C15.3383 0.222409 14.8013 0 14.2415 0C13.6816 0 13.1447 0.222409 12.7488 0.618299C12.3529 1.01419 12.1305 1.55113 12.1305 2.11101V6.33302H8.61213C7.46513 6.16937 6.29579 6.27496 5.19667 6.64145C4.09755 7.00793 3.09883 7.62523 2.27957 8.44449C1.46031 9.26375 0.843005 10.2625 0.476524 11.3616C0.110044 12.4607 0.00444916 13.6301 0.1681 14.777V16.0436C0.1681 16.2676 0.257063 16.4824 0.415419 16.6407C0.573776 16.7991 0.788553 16.8881 1.0125 16.8881H49.9879C50.2118 16.8881 50.4266 16.7991 50.5849 16.6407C50.7433 16.4824 50.8323 16.2676 50.8323 16.0436V14.777C50.9959 13.6301 50.8903 12.4607 50.5238 11.3616C50.1574 10.2625 49.54 9.26375 48.7208 8.44449C47.9015 7.62523 46.9028 7.00793 45.8037 6.64145C44.7046 6.27496 43.5352 6.16937 42.3882 6.33302Z"
+                                        fill="" />
+                                </svg>
+                                Day End
+                            </button>
+                        </div>
+                    </div>
+                    <div class="day_end_success_dialog h-100 d-flex align-items-center hide">
+                        <div class="row p-3">
+                            <div class="col-12  d-flex align-items-center justify-content-center">
+                                <img width="117" src="./assets/images/check-round-lg.png"></span>
+                            </div>
+                            <div class="col-12 mt-2">
+                                <p class="fs22 fw700 ng900 text-center mb-2" id="oldDayEndDate"></p>
+                                <p class="fs22 fw700 ng900 text-center mb-2" style="color: #108E38;">Day End Successfully</p>
+                                <p class="fs14 fw500 ng900 fs16 fw600 text-center mb-2">Your restaurant will reopen on <span class="fw600 de-new-date">27/06/2025</span></p>
+                            </div>
+                            <div class="col-12">
+                                <button type="button" class="btn dark_button_lg fs14 fw600 py-2 w-100" style="background-color: #1F2937;" data-dismiss="modal" aria-label="Close" onclick="reloadDashboard()"> Back to dashbaord</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Day Closed Details Modal-->
+
+        <!-- Pending Delivery Kot Items Modal-->
+        <div class="modal" id="pendingDeliveriesModal" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" role="document" style="width: 380px;">
+                <div class="modal-content">
+                    <div class="modal-header subtitle_1_lg neutral_800">
+                        <div class="modal-title d-flex align-items-center">
+                            <span class="material-icons primary_500 mr-1">access_time_filled</span>Pending Deliveries
+                        </div>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body pt-2 pb-0">
+                        <div id="pending-items-container">
+                            <p class="body_2_b neutral_600 text-center">No pending delivery items</p>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn outline_btn px-5" data-dismiss="modal">Cancel</button>
+                        <button id="markedInvItemDrd" type="button" class="btn primary_btn w-100" data-dismiss="modal">Marks all as Delivered</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- CLose Pending Delivery Kot Items Modal-->
+
+        
+        <!-- Display Invoice Details Modal-->
+         <div class="modal modal-filter fade" id="invoiceDetailsModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog" style="margin: 0px;width: 500px;max-width: 500px;" role="document">
+                <div class="modal-content " style="min-height: 100vh;  max-height: 100vh;">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title" id="">Invoice Details</h5>
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-sm outline_btn inv_print_btn"
+                                    data-toggle="tooltip"
+                                    data-placement="bottom"
+                                    title="Print">
+                                <span class="material-icons-outlined icon_font_16 cp" data-id="">print</span>
+                            </button>
+
+                            <button class="btn btn-sm outline_btn inv_edit_btn ml-2"
+                                    style="color: #ab2421;border-color: #ab2421;"
+                                    data-toggle="tooltip"
+                                    data-placement="bottom"
+                                    title="Edit">
+                                <span class="material-icons-outlined icon_font_16 cp" data-id="">edit</span>
+                            </button>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="modal-body border_r_4 py-0 px-3">
+                        <div class="row p-2 align-items-center">                        
+                            <div class="col-auto pl-2 pr-0">
+                                <p class="body_2 d-inline-block neutral_700">#<span id="ds_inv_no"></span></p>
+                            </div>
+                            <div class="col-auto p-0">                      
+                                <p class="body_2 d-flex neutral_700 align-content-center pl-1" id="ds_tab_lable"></p>
+                            </div>
+                            <div class="col-auto pl-1 pr-0"> 
+                                <div class="d-flex align-items-center justify-content-center ">                       
+                                    <svg class="pr-1" width="24" height="24" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 9C10.6575 9 12 7.6575 12 6C12 4.3425 10.6575 3 9 3C7.3425 3 6 4.3425 6 6C6 7.6575 7.3425 9 9 9ZM9 10.5C6.9975 10.5 3 11.505 3 13.5V14.25C3 14.6625 3.3375 15 3.75 15H14.25C14.6625 15 15 14.6625 15 14.25V13.5C15 11.505 11.0025 10.5 9 10.5Z" fill="#97A1B0"></path>
+                                    </svg>
+                                    <p class="body_2 d-flex align-items-center neutral_700" id="ds_no_of_pple">0</p>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex align-items-center justify-content-end">                       
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 11.5078H9V13.5078H7V11.5078ZM21 6.50781V20.5078C21 21.6078 20.1 22.5078 19 22.5078H5C3.89 22.5078 3 21.6078 3 20.5078L3.01 6.50781C3.01 5.40781 3.89 4.50781 5 4.50781H6V2.50781H8V4.50781H16V2.50781H18V4.50781H19C20.1 4.50781 21 5.40781 21 6.50781ZM5 8.50781H19V6.50781H5V8.50781ZM19 20.5078V10.5078H5V20.5078H19ZM15 13.5078H17V11.5078H15V13.5078ZM11 13.5078H13V11.5078H11V13.5078Z" fill="#9e9e9d"></path>
+                                    </svg>
+                                    <p class="body_2 d-inline-block neutral_700 align-content-center pl-1 pt-1">
+                                        <span id="ds_inv_date"></span>
+                                        <span id="ds_inv_time" class="inv-time-chip"></span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row m-0 border border_radius4 p-2">
+                            <div class="col-12">
+                                <div class="row border_b py-2">
+                                    <div class="col p-0">
+                                        <p class="body_2 d-flex align-items-center neutral_700">
+                                            <span class="material-icons-round material-medium neutral_400 pr-1">person</span>
+                                            <span id="ds_cust_name">-</span>
+                                        </p>
+                                    </div>
+                                    <div class="col-auto p-0 pl-2 justify-content-end">
+                                        <p class="body_2 d-flex align-items-center neutral_700">
+                                            <span class="material-icons-round material-medium neutral_400 pr-1">call</span>
+                                            <span id="ds_cust_mobile">-</span>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="row ds_add_cust">
+                                <div class="row">
+                                        <div class="col-12 px-3 border_b py-1" id="ds_address_row">
+                                        <p class="body_2_b d-inline-block neutral_700">Address:</p>
+                                        <p class="body_2 d-inline-block neutral_700" id="ds_address"></p>
+                                    </div>
+                                        <div class="col-12 px-3 py-1" id="ds_gst_row">
+                                        <p class="body_2_b d-inline-block neutral_700">GST No:</p>
+                                        <p class="body_2 d-inline-block neutral_700" id="ds_gst_no"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row border-1 border_radius4 mt-3">
+                            <div class="col-12">
+                                <div class="border border_radius4">
+                                    <div id="invoice_details">
+                                        <table class="table mb-0">
+                                            <thead>
+                                                <tr>
+                                                    <th class="table_header_custom_sm table_td_sm" scope="col"
+                                                        width="55%">ITEM</th>
+                                                    <th class="table_header_custom_sm table_td_sm text-center"
+                                                        scope="col" width="15%">QTY</th>
+                                                    <th class="table_header_custom_sm table_td_sm text-right"
+                                                        scope="col" width="15%">PRICE</th>
+                                                    <th class="table_header_custom_sm table_td_sm text-right"
+                                                        width="15%">TOTAL</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="all_item">
+                                            </tbody>
+                                            <tfoot id="invoice_total_details">
+                                                <tr>
+                                                    <td class="table_td_text_sm table_td_sm text-right"></td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" colspan="2">
+                                                        Total Amount:</td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" id="ds_total">
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="table_td_text_sm table_td_sm text-right"></td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" colspan="2">
+                                                        Discount:</td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" id="ds_disc">
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="table_td_text_sm table_td_sm"></td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" colspan="2">Sub
+                                                        Total:</td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" id="ds_sub_tot">
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="table_td_text_sm table_td_sm text-right"></td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" colspan="2">
+                                                        SGST:</td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" id="ds_sgst">
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="table_td_text_sm table_td_sm"></td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" colspan="2">
+                                                        CGST:</td>
+                                                    <td class="table_td_text_sm table_td_sm text-right" id="ds_cgst">
+                                                    </td>
+                                                </tr>
+                                                <!-- <tr>
+                                                    <td class="table_td_text table_td_sm"> <p class="body_2_b d-inline-block neutral_700">Invoice By:</p> <span class="body_2 d-inline-block neutral_700" id="ds_created_name"></span></td>
+                                                    <td class="table_td_text table_td_sm text-right subtitle_1_lg" colspan="2">Grand
+                                                        Total:</td>
+                                                    <td class="table_td_text table_td_sm text-right subtitle_1_lg" id="ds_inv_amt"></td>
+                                                </tr> -->
+                                            </tfoot>
+                                        </table>
+                                        <!-- <div class="row m-0 white_bg py-2">                                                              
+                                            <div class="col pr-0 d-flex align-items-center">
+                                                <p class="body_2_b d-inline-block neutral_700">Receipt:</p>
+                                                <div class="d-flex neutral_700 px-2 py-1" id="ds_rcpt_collection"></div>
+                                            </div>
+                                            <div class="col-auto pl-0">
+                                                <p class="body_2_b d-inline-block neutral_700">Received By:</p>
+                                                <div class="body_2 d-inline-block neutral_700" id="ds_rc_created"></div>
+                                            </div>
+                                        </div> -->
+                                        </div>
+                                    </div>
+                                <div class="row m-0 primary_bg_50 py-2">
+                                    <div class="col-12 d-flex justify-content-end primary_500i">
+                                        Grand Total : <span class="ml-1" id="ds_inv_amt"></span>
+                                </div>
+                            </div>
+                                <div class="row m-0 white_bg py-2">                                                              
+                                    <div class="col pr-0 d-flex align-items-center">
+                                        <p class="body_2_b d-inline-block neutral_700">Receipt:</p>
+                                        <div class="d-flex neutral_700 px-2 py-1" id="ds_rcpt_collection"></div>
+                                </div>
+                                    <div class="col-auto pl-0">
+                                        <p class="body_2_b d-inline-block neutral_700">Received By:</p>
+                                        <div class="body_2 d-inline-block neutral_700" id="ds_rc_created"></div>
+                            </div>  
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Display Invoice Details Modal-->
+
+        <!-- Printer Setting Modal-->
+        <div class="modal" id="printer_box_dialog" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 800px;">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Print Management</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0">
+                            <div class="col-6 pr-2 pl-0">
+                                <div class="border border_r_4 m-0">
+                                    <div class="row m-0">
+                                        <div class="col-12 pb-3  pt-3  primary_bg_50">
+                                            <p class="subtitle_1_lg primary_500 " style="text-transform:capitalize;">KOT Print</p>
+                                        </div>
+                                    </div>
+                                    <div class="row m-0 mt-3 mb-1 hide">
+                                        <div class="col-12">
+                                            <div class="border border_r_4 pt-2 pb-2">
+                                                <svg class="checkbox-symbol">
+                                                    <symbol id="check" viewbox="0 0 12 10">
+                                                        <polyline points="1.5 6 4.5 9 10.5 1" stroke-linecap="round"
+                                                            stroke-linejoin="round" stroke-width="2"></polyline>
+                                                    </symbol>
+                                                </svg>
+
+                                                <input class="checkbox-input" id="chk_kit_cat_print" name="chk_kit_cat_print"
+                                                    type="checkbox" />
+                                                <label class="checkbox subtitle_2 p-1 neutral_700" for="chk_kit_cat_print">
+                                                    <span>
+                                                        <svg width="12px" height="10px">
+                                                            <use xlink:href="#check"></use>
+                                                        </svg>
+                                                    </span>
+                                                    <span>Kichen Category wise Print</span>
+                                                </label>
+                                                <div id="kot_cat_print_box" style="padding-left: 30px; display: none;">
+                                                    <p class="captain_sm neutral_500 ">For Better Performace assign kitchen category to all menu Item.</p>
+
+                                                    <div class="row mt-3 pt-2 mr-2 border border_r_4">
+                                                        <div class="col-12 px-2" id="kit_cat_multi_printer_box" style="display: none;">
+                                                            <div id="kit_cat_sec_printer">
+
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row m-0">
+                                        <div class="col-12 mt-2" id="kot_single_printer_box">
+                                            <div class="form-group">
+                                                <label class="input_box_label">Select KOT Printer</label>
+                                                <select class="form-control input_box_custom only-dashed"
+                                                    name="installedPrinterName1" id="installedPrinterName1">
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row m-0">
+                                        <div class="col-5 pr-2">
+                                            <div class="form-group">
+                                                <label class="input_box_label">Select KOT Print Size</label>
+                                                <select class="form-control input_box_custom only-dashed" name="kot_print_size" id="kot_print_size">
+                                                    <option data-fun="eresto_kot_80mm" value="3">Eresto 80 Col</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-5 pl-2 pr-2">
+                                            <div class="form-group">
+                                                <label class="input_box_label">Select KOT Print Size</label>
+                                                <select class="form-control input_box_custom only-dashed" name="kot_print_option" id="kot_print_option">
+                                                    <option value="1">Kot Print 1</option>
+                                                    <option value="2">Kot Print 2</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-2 pl-0">
+                                            <div class="form-group">
+                                            <label class="input_box_label">&nbsp;</label>
+                                            <button class="primary_outline_btn btn cp" data-toggle="modal" data-target="#view_kot_option"><span class="material-icons-outlined">visibility</span></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row m-0">
+                                        <div class="col-2 pr-2">
+                                            <div class="form-group">
+                                                <label class="input_box_label">Copies</label>
+                                                <input type="text" class="form-control input_box_custom only-numeric" name="invoice_copy1" id="invoice_copy1" value="1" placeholder="1">
+                                            </div>
+                                        </div>
+                                        <div class="col-10 pl-2" style="margin-top:32px ;">
+                                            <svg class="checkbox-symbol">
+                                                <symbol id="check" viewBox="0 0 12 10">
+                                                    <polyline points="1.5 6 4.5 9 10.5 1" stroke-linecap="round"
+                                                        stroke-linejoin="round" stroke-width="2"></polyline>
+                                                </symbol>
+                                            </svg>
+                                            <input class="checkbox-input" id="kot_status" name="kot_status" type="checkbox">
+                                            <label class="checkbox subtitle_2   p-1 neutral_700" for="kot_status">
+                                                <span>
+                                                    <svg width="12px" height="10px">
+                                                        <use xlink:href="#check"></use>
+                                                    </svg>
+                                                </span>
+                                                <span>Print Kot on submit kot</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 pl-2 pr-0 ">
+                                <div class="row m-0 border  border_r_4">
+                                    <div class="col-12 pb-3 pt-3 primary_bg_50">
+                                        <p class="subtitle_1_lg primary_500 " style="text-transform:capitalize;">Invoice Print </p>
+                                    </div>
+                                    <div class="col-12 mt-2">
+                                        <div class="form-group">
+                                            <label class="input_box_label">Select Invoice Printer</label>
+                                            <select class="form-control input_box_custom only-dashed"
+                                                name="installedPrinterName2" id="installedPrinterName2">
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label class="input_box_label">Select Invoice Print Size</label>
+                                            <select class="form-control input_box_custom only-dashed" name="printer1" id="printer1">
+                                                <option data-fun="eresto_inv_a5_plain" value="1">A5 Plain Paper</option>
+                                                <option data-fun="eresto_inv_80mm" value="2">80 Col Thermal</option>
+                                                <option data-fun="eresto_inv_a5_pre_print" value="3">A5 Pre Printed</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-2 pr-2">
+                                        <div class="form-group">
+                                            <label class="input_box_label">Copies</label>
+                                            <input type="text" class="form-control input_box_custom only-numeric"
+                                                name="invoice_copy2" id="invoice_copy2" value="1" placeholder="1">
+                                        </div>
+                                    </div>
+                                    <div class="col-10 pl-2" style="margin-top:32px ;">
+                                        <svg class="checkbox-symbol">
+                                            <symbol id="check" viewBox="0 0 12 10">
+                                                <polyline points="1.5 6 4.5 9 10.5 1" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke-width="2"></polyline>
+                                            </symbol>
+                                        </svg>
+                                        <input class="checkbox-input" id="print_status" name="print_status"
+                                            type="checkbox">
+                                        <label class="checkbox subtitle_2   p-1 neutral_700" for="print_status">
+                                            <span>
+                                                <svg width="12px" height="10px">
+                                                    <use xlink:href="#check"></use>
+                                                </svg>
+                                            </span>
+                                            <span>Print Invoice on submit Invoice</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn outline_btn" data-dismiss="modal">Close</button>
+                        <button type="button" class="btn primary_btn " onclick="savePrinterSettings()">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal " id="view_kot_option" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-xl modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Preview Kot Options</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row m-0">
+                            <div class="col-6  pr-2 pl-0">
+                                <div class="row border  border_r_4 m-0">
+                                    <div class="col-12 pb-3  pt-3  primary_bg_50">
+                                        <p class="subtitle_1_lg primary_500 " style="text-transform:capitalize;">Option 1
+                                        </p>
+                                    </div>
+                                    <div class="col-12 d-flex align-items-center justify-content-center mt-2">
+                                        <img src="./assets/images/no-data-found.png" class="" style="width:320px;"  alt="">
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            <div class="col-6  pr-2 pl-0">
+                                <div class="row border  border_r_4 m-0">
+                                    <div class="col-12 pb-3  pt-3  primary_bg_50">
+                                        <p class="subtitle_1_lg primary_500 " style="text-transform:capitalize;">Option 2
+                                        </p>
+                                    </div>
+                                    <div class="col-12 mt-2 d-flex align-items-center justify-content-center">
+                                        <img src="./assets/images/no-data-found.png" class="" style="width:320px;"   alt="">
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                
+                </div>
+            </div>
+        </div>
+        <!--Close Printer Setting Modal-->
+    </div>
+  </div>

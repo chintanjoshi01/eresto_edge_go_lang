@@ -1,0 +1,9 @@
+[build]
+# The command to start your Wails application in dev mode.
+cmd = "cmd /C wails-dev.bat"
+# The directories to watch for changes.
+exclude_dir = ["frontend"]
+# File extensions to watch for changes.
+include_ext = ["go"]
+# A delay before restarting.
+delay = 1000

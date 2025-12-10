@@ -1,0 +1,326 @@
+<div class="">
+    <!-- Header -->
+    <header class="navbar navbar-expand-lg navbar-light white_bg">
+        <div class="col-auto pl-0 d-flex align-items-center justify-content-start mt-1">
+            <svg id="menu-hide" style="display:show;" width="28px" height="28px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4 18L20 18" stroke="#000000" stroke-width="2" stroke-linecap="round"></path> <path d="M4 12L20 12" stroke="#000000" stroke-width="2" stroke-linecap="round"></path> <path d="M4 6L20 6" stroke="#000000" stroke-width="2" stroke-linecap="round"></path> </g></svg>
+        </div>
+        <div class="col px-0 d-flex align-items-center justify-content-start">
+            <img src="./assets/images/eresto-pos-logo.svg" alt="" width="130">
+            <div class="nav-resto-name"></div>
+        </div>
+        <div class="col-auto pr-0 d-flex align-items-center justify-content-end">                 
+            <ul class="navbar-nav flex-row ml-md-auto d-none d-md-flex">                                             
+                <li class="nav-item dropdown my-auto flex-auto">
+                    <div class="nav-link pl-0 py-0 dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="./assets/images/avtar.png" alt="" width="35">
+                    </div>
+                    <div class="dropdown-menu profile-dropdown-menu dropdown-menu-right">
+                        <div class="dropdown-item one-page-link py-2">
+                            <div class="row">
+                                <div class="col-auto px-0">
+                                    <img src="./assets/images/avtar.png" alt="" width="45">
+                                </div>
+                                <div class="col-9">
+                                    <div class="user_name text-ellipsis"></div>
+                                    <div class="user_email mt-2 text-ellipsis"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <div class="dropdown-item py-3 d-flex align-items-center" id="logoutPOSBtn">
+                            <span class="material-icons-round mr-2">logout</span> Logout
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>      
+    </header>
+
+    <!-- Main Grid -->
+    <div class="container-fluid p-2">
+        <div class="row no-gutters">
+            <div class="col pl-3">
+                <div class="card card-box-shdw captain-details-card">
+                    <div class="row m-auto scroll_container_h align-content-start max-height140 w-100" id="initAnimLogo">
+                        <div class="min-height140 d-flex align-items-center w-100 justify-content-center pl-3" style="width: 202px;">
+                            <img src="./assets/images/eresto-pos-logo-xl.svg" width="500" alt="Eresto" style="opacity: 0.5;">
+                        </div>
+                        <button type="button" class="btn primary_btn edit-pos-devices m-auto" onclick="fetchPOSDeviceList()">Manage POS Device</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-section">
+        <!-- Pos Device List modal-->
+        <div class="modal" id="posDeviceListModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">POS Machines</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body m-1">
+                        <div id="posDevicesList" class="row">
+                            <div class="col-4 px-2">
+                                <div class="col-4 px-2 pb-3">
+                                    <div class="card h-100">
+                                        <div class="card-body new-pos-btn cp">
+                                            <div class="d-flex align-items-center justify-content-center pb-1">
+                                                <svg width="92" height="92" viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M19.168 46H72.8346" stroke="#AC2525" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                    <path d="M46 19.167V72.8337" stroke="#AC2525" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </div>
+                                            <div class="d-flex align-items-center justify-content-center pb-1"><span class="subtitle_1_lg ng800">Add POS Machine</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Pos Device List modal-->
+
+        <!-- Pos Device Details modal-->
+        <div class="modal" id="pos_device_details" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Add POS Device</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label for="posd_name" class="input_box_label">POS Device Name</label>
+                                    <input type="text" class="form-control input_box_custom" maxlength="100" id="posd_name" name="posd_name" placeholder="Name" tabindex="1">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <label class="input_box_label" for="posd_device_id">Device ID</label>
+                                    <input type="text" class="form-control input_box_custom" id="posd_device_id" name="posd_device_id" placeholder="Device ID" readonly tabindex="2">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <!-- <div class="form-group">
+                                    <label class="posd_tmpl_id" for="posd_tmpl_id">Default Invoice Template</label>
+                                    <select class="form-control input_box_custom"id="posd_tmpl_id" name="posd_tmpl_id" tabindex="3">
+                                    </select>
+                                </div> -->
+                                <div class="form-group">
+                                    <label class="posd_tmpl_id" for="posd_tmpl_id">Default Invoice Template</label>
+                                    <div class="input-group">
+                                        <select class="form-control input_box_custom"id="posd_tmpl_id" name="posd_tmpl_id" tabindex="3">
+                                        </select>
+                                        <div class="input-group-append">
+                                            <span class="input-group-text bg-white material-icons material-large primary_500 py-0 add-inv-tmpl-btn cp">add</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                    
+                            </div>
+                            <div class="col-12 posdStatusField">
+                                <div class="form-group">
+                                    <label for="posd_active" class="posd_status">Status</label>
+                                    <div>
+                                        <div class="form-check form-check-inline mb-1">
+                                            <input class="form-check-input" type="radio" name="posd_status" id="posd_active" value="1" checked="">
+                                            <label class="form-check-label" for="posd_active">Active</label>
+                                        </div>
+                                        <div class="form-check form-check-inline mb-1">
+                                            <input class="form-check-input" type="radio" name="posd_status" id="posd_disable" value="0">
+                                            <label class="form-check-label" for="posd_disable">Disable</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <input type="hidden" name="posd_id" id="posd_id" value="0"/>
+                        <button type="button" class="btn outline_btn" data-dismiss="modal" tabindex="6">Close</button>
+                        <button type="button" class="btn primary_btn save-pos-btn" tabindex="7">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Pos Device Details modal-->
+
+        <!-- Invoice Template modal-->
+        <div class="modal" id="inv_tmpl_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle">
+            <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header headline_5 neutral_700">
+                        <h5 class="modal-title">Create Invocie Template</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body w-100">
+                        <div class="row">
+                            <div class="col-6 pr-2">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="posd_name" class="input_box_label">Invoice Template Name</label>
+                                            <input type="text" class="form-control input_box_custom" id="inv_template" name="inv_template" placeholder="Invoice Template Name" tabindex="1">
+                                        </div>
+                                    </div>
+                                    <div class="col-12 posdStatusField">
+                                        <div class="form-group">
+                                            <label for="invoicing" class="input_box_label">GST Details</label>
+                                            <div>
+                                                <div class="form-check form-check-inline mb-1">
+                                                    <input class="form-check-input" type="radio" name="invoicing" id="inclusive_tax" value="2" checked="">
+                                                    <label class="form-check-label" for="inclusive_tax">Inclusive Tax</label>
+                                                </div>
+                                                <div class="form-check form-check-inline mb-1">
+                                                    <input class="form-check-input" type="radio" name="invoicing" id="exclusive_tax" value="1">
+                                                    <label class="form-check-label" for="exclusive_tax">Exclusive Tax</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Invoice Title</label>
+                                            <input type="text" class="form-control input_box_custom" id="inv_title" name="inv_title" placeholder="Invoice Title" tabindex="2">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 pr-1">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Invoice Start No</label>
+                                            <input type="number" class="form-control input_box_custom" min="1" id="inv_no_start" name="inv_no_start" placeholder="Invoice Start No" tabindex="3">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 pl-1">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Invoice Length</label>
+                                            <input type="number" class="form-control input_box_custom" min="0" id="inv_no_len" name="inv_no_len" placeholder="Invoice Length" tabindex="4">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 pr-1">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Invoice No Prefix</label>
+                                            <input type="text" class="form-control input_box_custom" maxlength="10" id="inv_prfx" name="inv_prfx" placeholder="Invoice No Prefix" tabindex="5">
+                                        </div>
+                                    </div>
+                                    <div class="col-6 pl-1">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Invoice No Suffix</label>
+                                            <input type="text" class="form-control input_box_custom" maxlength="10" id="inv_sufx" name="inv_sufx" placeholder="Invoice No Suffix" tabindex="5">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 pl-2">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Top Text</label>
+                                            <input type="text" class="form-control input_box_custom" id="inv_top_note" name="inv_top_note" placeholder="Top Text" tabindex="6">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Bottom Text</label>
+                                            <input type="text" class="form-control input_box_custom" id="inv_foot_note" name="inv_foot_note" placeholder="Bottom Text" tabindex="7">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label class="input_box_label" for="inv_title">Payment Link/URL</label>
+                                            <input type="text" class="form-control input_box_custom" id="pymt_qrc" name="pymt_qrc" placeholder="Payment Link/URL" tabindex="8">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <input type="hidden" name="posd_id" id="posd_id" value="0"/>
+                        <button type="button" class="btn outline_btn" data-dismiss="modal" tabindex="10">Close</button>
+                        <button type="button" class="btn primary_btn save-inv-tmpl-btn" tabindex="9">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Invoice Template modal-->
+
+        
+        <!-- Device Max Registered Alert -->
+        <div class="modal" id="devicesMaxRegAlert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-center my-2">
+                                <svg width="111" height="111" viewBox="0 0 111 111" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M55.5 78.625V97.125" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M101.75 60.125V69.375C101.75 71.8283 100.775 74.181 99.0407 75.9157C97.306 77.6504 94.9533 78.625 92.5 78.625H18.5C16.0467 78.625 13.694 77.6504 11.9593 75.9157C10.2246 74.181 9.25 71.8283 9.25 69.375V23.125C9.25 20.6717 10.2246 18.319 11.9593 16.5843C13.694 14.8496 16.0467 13.875 18.5 13.875H50.875" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M89.5 40.75C98.4746 40.75 105.75 33.4746 105.75 24.5C105.75 15.5254 98.4746 8.25 89.5 8.25C80.5254 8.25 73.25 15.5254 73.25 24.5C73.25 33.4746 80.5254 40.75 89.5 40.75Z" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M89.5 18V24.5" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M89.5 31H89.5163" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M37 97.125H74" stroke="#54647D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+
+                            </div>
+                            <div class="col-12">
+                                <p class="headline_6 ng800 text-center pb-1">Maximum POS Devices Reached</p>
+                                <p class="subtitle_1 ng600 text-center pb-1">You can only have one active POS devices at a time. Please disable one before adding a new device.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">                       
+                        <button type="button" class="btn outline_btn w-50" data-dismiss="modal" onclick="logoutBtn()">Close</button>
+                        <button type="button" class="btn primary_btn edit-pos-devices w-50" data-dismiss="modal" onclick="fetchPOSDeviceList()">Manage POS Device</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Device Max Registered Alert -->
+       
+        <!-- Forcely Disable POS Confirm Box -->
+        <div class="modal" id="forceDisableConfirmbox" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12 d-flex mb-2 mt-2">
+                                <span class="material-icons-round primary_500 m-auto icon_font_56 primary_500">
+                                    do_not_disturb
+                                </span>
+                            </div>
+                            <div class="col-12">
+                                <p class="headline_5 neutral_700 text-center mb-1">Force Disable POS Device</p>
+                                <p class="body_2 neutral_500 text-center fdc-msg" style="line-height: normal;">Would you like to disable it anyway?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer justify-content-center">
+                        <button type="button" class="btn outline_btn w-100" data-dismiss="modal">No</button>
+                        <button type="button" class="btn primary_btn w-100" id="confirmForceDisableBtn">Yes, Disable</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Close Forcely Disable POS Confirm Box -->
+    </div>
+</div>

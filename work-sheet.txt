@@ -1,0 +1,63 @@
+Date: 2025-08-13
+------------------------
+1) Check Database CLoud mode od POS mode - time server not show pos
+2) Kitchen Delivery app Permission send in Login time if not not track - DONE
+3) Invoice Takwaway genrate time kitchn delivery tracking issue
+4) Sync Innvoice time send delivery tracking field 4 pending
+
+Update api
+===
+app/Http/Controllers/Api/v4/ErestoLoginController.php
+lite.eresto.app/app/Helpers/NewRptHelper.php
+lite.eresto.app/app/Http/Controllers/Api/v4/PosInvoiceController.php
+
+
+2025-09-09-----
+======
+copy this files lite eresto to plus eresto solved error Table Management
+=========
+public/assets/v2/resto/js/settings/tab_section_new.js
+assets/v2/resto//image/del_light_icon.svg
+assets/v2/resto//image/cancel_icon.svg 
+assets/v2/resto//image/upload.svg
+
+======
+update this 4 pages Not found Tables and section for dashboard
+======
+resources/views/v2/resto/modals/no_table_found_modal.blade.php
+public/assets/v2/resto/js/dashboardPOS.js
+resources/views/v2/resto/dashboard_pos.blade.php
+resources/views/v2/resto/layouts/full_resto_layout.blade.php
+
+=======
+Wails Login Changes 
+========
+DB Changes===
+ALTER TABLE `users` ADD `wt` VARCHAR(100) NULL DEFAULT NULL COMMENT 'wails_token' AFTER `device_token`, ADD `wt_expires_at` TIMESTAMP NULL DEFAULT NULL COMMENT 'wails_token_expires_at' AFTER `wt`;
+
+api.php in 
+after this line ----> Route::get('get_pos_last_sync_data', 'ErestoPosController@getPosLastSyncData');
+add this line ---> Route::post('gen_wails_login_token', 'ErestoPosController@generateWailsLoginToken');
+
+web.php in 
+after this line ----> Route::get('api/v4/ese_resto_login', 'Auth\LoginController@eseWebLogin');
+add this line ---> Route::get('/wails-login','Auth\LoginController@wailsWebLogin');
+
+app/Http/Controllers/Api/v4/ErestoPosController.php
+app/Http/Controllers/Auth/LoginController.php
+
+
+
+===
+=========
+Edge Changes for Menu item not avaiable show - 2025-11-19
+=========
+app/Http/Controllers/Api/Edge/ErestoMenuController.php
+
+
+========================
+if RUN Testing mode
+========================
+
+ls=https://lite.eresto.app
+ep=https://edge.eresto.app/api/v1/

@@ -1,0 +1,58 @@
+[
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 1,
+    "pos_device_id": "8D86960B-4AFC-6744-859D-B26B6E71DF07",
+    "pos_name": "CHIRAG LPTP"
+  },
+  {
+    "def_inv_tmpl_id": 3,
+    "en": 0,
+    "id": 2,
+    "pos_device_id": "35444335-3433-5333-3034-4CCF7CBB9A51",
+    "pos_name": "HP-VICTUS-ANURAAG"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 3,
+    "pos_device_id": "82251C60-169F-1E46-B7CC-59C1597A0DDD",
+    "pos_name": "Chintan"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 4,
+    "pos_device_id": "2FE5314C-25B2-11B2-A85C-DCAD97FA5DB2",
+    "pos_name": "Kapil laptop"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 5,
+    "pos_device_id": "5EDA2B9F-6F4D-11EB-810A-7C8AE16C21FF",
+    "pos_name": "PRINCE LPTP"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 6,
+    "pos_device_id": "4C4C4544-004E-3210-8039-B3C04F383132",
+    "pos_name": "Boot-Camp-PC"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 0,
+    "id": 7,
+    "pos_device_id": "BC49A980-A078-11E2-9742-6C3BE52DF145",
+    "pos_name": "SS-DESKTOP"
+  },
+  {
+    "def_inv_tmpl_id": 1,
+    "en": 1,
+    "id": 8,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA9545",
+    "pos_name": "Ketan PC"
+  }
+]

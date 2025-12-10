@@ -1,0 +1,666 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eresto Edge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.10.20/css/dataTables.bootstrap4.min.css"  />
+  <link rel="stylesheet" href="https://cdn.datatables.net/responsive/2.2.3/css/responsive.bootstrap4.min.css"  />
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body style="background-color: #f8f9fa;">
+    <div id="app">
+        <div id="login-page-container"></div>
+        <div id="pos-page-container"></div>
+        <div id="app-layout" style="display: none;">
+            <!-- Header -->
+            <header class="navbar navbar-expand-lg navbar-light white_bg onoff-bg">
+                <div class="col px-0 d-flex align-items-center justify-content-start" >
+                    <img src="./assets/images/eresto-pos-logo.svg" alt="" width="130">
+                    <div id="resto-name" class="nav-resto-name">
+                    </div>
+                </div>
+                <div class="col-auto pr-0 d-flex align-items-center justify-content-end">                 
+                    <ul class="navbar-nav flex-row ml-md-auto d-none d-md-flex">
+                        <li class="nav-item flex-auto my-auto">
+                            <div id="cust-odr-mdl" class="d-flex nav-noo position-relative noty-sdw cp">
+                                <span id="noty-noo" class="noty-round blinking-btn" style="display: none;"></span>
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#54647D" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.34771 0.69697C5.4001 0.696864 5.45249 0.696758 5.50647 0.696648C5.68211 0.696351 5.85774 0.69639 6.03338 0.696429C6.15927 0.696288 6.28517 0.69613 6.41106 0.695952C6.7176 0.695563 7.02413 0.695433 7.33067 0.695407C7.5799 0.695385 7.82912 0.695289 8.07835 0.69514C8.78529 0.694727 9.49223 0.694511 10.1992 0.694546C10.2373 0.694548 10.2754 0.69455 10.3146 0.694552C10.3528 0.694554 10.3909 0.694556 10.4302 0.694558C11.0483 0.694577 11.6663 0.694128 12.2844 0.693467C12.9193 0.692794 13.5543 0.69247 14.1892 0.692511C14.5456 0.692526 14.9019 0.692398 15.2583 0.691893C15.5617 0.691466 15.8651 0.691365 16.1685 0.691682C16.3232 0.691835 16.4779 0.691788 16.6326 0.691432C16.8005 0.69107 16.9685 0.691287 17.1364 0.691649C17.185 0.691407 17.2335 0.691166 17.2836 0.690918C17.7314 0.693044 18.1224 0.729106 18.4524 1.06139C18.65 1.28047 18.7628 1.47238 18.7625 1.77495C18.7627 1.81983 18.7629 1.86471 18.7631 1.91095C18.7628 1.95988 18.7626 2.0088 18.7623 2.05921C18.7624 2.13761 18.7624 2.13761 18.7625 2.21759C18.7627 2.39307 18.7622 2.56853 18.7616 2.74401C18.7616 2.86965 18.7616 2.9953 18.7617 3.12095C18.7617 3.39164 18.7614 3.66233 18.7609 3.93302C18.7602 4.32439 18.7599 4.71575 18.7598 5.10712C18.7596 5.7421 18.759 6.37708 18.7581 7.01206C18.7572 7.62886 18.7566 8.24567 18.7562 8.86247C18.7561 8.9005 18.7561 8.93852 18.7561 8.97769C18.756 9.16844 18.7558 9.35919 18.7557 9.54994C18.7547 11.1323 18.7531 12.7146 18.751 14.297C18.5481 14.2574 18.4755 14.1621 18.3291 14.0157C17.9776 13.7423 17.6398 13.618 17.2041 13.547C17.204 13.4978 17.2039 13.4487 17.2038 13.398C17.201 12.2033 17.1975 11.0086 17.1931 9.81389C17.191 9.23614 17.1891 8.65839 17.1879 8.08064C17.1868 7.5772 17.1853 7.07378 17.1831 6.57035C17.182 6.30366 17.1811 6.03698 17.1808 5.77029C17.1805 5.51948 17.1796 5.26867 17.1781 5.01786C17.1777 4.92562 17.1776 4.83339 17.1776 4.74115C17.1777 4.61557 17.1769 4.49001 17.1759 4.36443C17.1762 4.32763 17.1764 4.29083 17.1766 4.25292C17.1752 4.06188 17.1752 4.06188 17.0946 3.89336C16.9585 3.80693 16.8405 3.79111 16.6837 3.79096C16.6443 3.79081 16.605 3.79066 16.5645 3.7905C16.4997 3.79061 16.4997 3.79061 16.4336 3.79072C16.3877 3.79061 16.3418 3.79051 16.2945 3.7904C16.14 3.7901 15.9855 3.79014 15.831 3.79018C15.7206 3.79004 15.6101 3.78988 15.4996 3.7897C15.199 3.78929 14.8984 3.78918 14.5978 3.78915C14.4101 3.78912 14.2224 3.78902 14.0347 3.78889C13.4142 3.78848 12.7937 3.78826 12.1732 3.7883C12.1397 3.7883 12.1062 3.7883 12.0718 3.7883C12.0215 3.7883 12.0215 3.7883 11.9702 3.78831C11.4272 3.78833 10.8842 3.78788 10.3412 3.78722C9.78376 3.78654 9.22636 3.78622 8.66896 3.78626C8.35595 3.78628 8.04294 3.78614 7.72994 3.78564C7.43561 3.78519 7.14128 3.78518 6.84696 3.78553C6.73881 3.78558 6.63067 3.78546 6.52252 3.78518C6.37512 3.78482 6.22773 3.78504 6.08033 3.7854C6.01584 3.78504 6.01584 3.78504 5.95005 3.78467C5.65752 3.78231 5.65752 3.78231 5.39163 3.89074C5.31446 4.04905 5.28615 4.17722 5.28608 4.35242C5.28571 4.41952 5.28571 4.41952 5.28534 4.48798C5.28555 4.53675 5.28576 4.58551 5.28597 4.63576C5.28575 4.71391 5.28575 4.71391 5.28553 4.79364C5.28516 4.96857 5.28545 5.14348 5.28575 5.31841C5.28562 5.44368 5.28546 5.56895 5.28525 5.69422C5.28483 5.99935 5.28492 6.30448 5.28519 6.60961C5.28541 6.85759 5.28543 7.10557 5.28533 7.35354C5.28532 7.38883 5.2853 7.42412 5.28529 7.46047C5.28526 7.53216 5.28523 7.60384 5.2852 7.67552C5.28493 8.34777 5.28524 9.02002 5.28574 9.69227C5.28616 10.2692 5.28609 10.846 5.28566 11.4229C5.28515 12.0928 5.28496 12.7626 5.28524 13.4324C5.28527 13.5038 5.2853 13.5753 5.28533 13.6467C5.28535 13.6818 5.28536 13.717 5.28538 13.7532C5.28546 14.0009 5.28532 14.2486 5.2851 14.4962C5.28484 14.7981 5.28491 15.0999 5.28541 15.4018C5.28565 15.5558 5.2857 15.7098 5.28544 15.8638C5.28519 16.0307 5.2855 16.1976 5.28597 16.3645C5.28566 16.4376 5.28566 16.4376 5.28534 16.5122C5.28558 16.557 5.28583 16.6017 5.28608 16.6478C5.2861 16.7056 5.2861 16.7056 5.28613 16.7645C5.29991 16.8942 5.33399 16.9927 5.39163 17.1095C5.56299 17.2084 5.71993 17.2158 5.91509 17.2182C6.00094 17.2196 6.00094 17.2196 6.08851 17.221C6.14985 17.2215 6.21118 17.2221 6.27438 17.2226C6.33815 17.2235 6.40193 17.2244 6.4657 17.2254C6.63299 17.2278 6.80029 17.2297 6.96759 17.2314C7.13853 17.2333 7.30947 17.2357 7.4804 17.238C7.81539 17.2426 8.15038 17.2465 8.48538 17.2501C8.65034 17.6364 8.80117 18.0259 8.94314 18.4211C8.96366 18.4778 8.98418 18.5346 9.00531 18.5931C9.05952 18.7431 9.11357 18.8932 9.16757 19.0432C9.22114 19.192 9.27487 19.3407 9.32858 19.4894C9.41278 19.7226 9.49684 19.9558 9.58081 20.189C9.66355 20.4188 9.74651 20.6486 9.82965 20.8783C9.84936 20.9328 9.86908 20.9874 9.88939 21.0436C9.92675 21.1469 9.96417 21.2502 10.0016 21.3536C10.0181 21.3991 10.0345 21.4446 10.0514 21.4914C10.0659 21.5314 10.0804 21.5714 10.0953 21.6125C10.126 21.7032 10.126 21.7032 10.126 21.7501C9.40519 21.7545 8.68437 21.7578 7.96354 21.7598C7.62882 21.7608 7.29411 21.7621 6.9594 21.7643C6.66755 21.7661 6.37571 21.7673 6.08386 21.7678C5.92942 21.768 5.77501 21.7687 5.62057 21.7699C5.44787 21.7713 5.27521 21.7715 5.1025 21.7714C5.05169 21.7721 5.00088 21.7727 4.94853 21.7734C4.5917 21.7715 4.34342 21.7121 4.06778 21.4705C4.04252 21.44 4.01726 21.4095 3.99124 21.378C3.96525 21.3477 3.93927 21.3173 3.9125 21.2859C3.76292 21.0688 3.73924 20.8835 3.73894 20.6224C3.73878 20.5894 3.73861 20.5565 3.73845 20.5226C3.73801 20.412 3.73824 20.3014 3.73847 20.1908C3.73829 20.1109 3.73808 20.0309 3.73782 19.9509C3.73725 19.7309 3.73726 19.5109 3.73737 19.2909C3.73739 19.0537 3.73687 18.8165 3.73643 18.5793C3.73565 18.1145 3.73539 17.6497 3.73534 17.1849C3.7353 16.8072 3.7351 16.4294 3.73481 16.0517C3.73398 14.9811 3.73355 13.9105 3.73362 12.8399C3.73362 12.7821 3.73363 12.7244 3.73363 12.6649C3.73363 12.6071 3.73364 12.5493 3.73364 12.4897C3.73368 11.5528 3.73278 10.6158 3.73146 9.67882C3.73012 8.7171 3.72947 7.75538 3.72955 6.79366C3.72958 6.25358 3.72932 5.71351 3.72831 5.17343C3.72746 4.71362 3.72725 4.25381 3.72789 3.79399C3.7282 3.55936 3.7282 3.32474 3.72739 3.0901C3.72665 2.87529 3.72678 2.6605 3.7276 2.44569C3.72775 2.368 3.72758 2.2903 3.72705 2.21261C3.72426 1.76642 3.72307 1.41783 4.0306 1.06689C4.44862 0.720887 4.81792 0.696183 5.34771 0.69697ZM9.80081 2.44933C9.73697 2.57949 9.73697 2.57949 9.78323 2.72765C9.83695 2.86237 9.83695 2.86237 9.9385 2.95324C10.0763 2.9996 10.2047 3.00647 10.3494 3.00767C10.4156 3.00834 10.4156 3.00834 10.4831 3.00903C10.5541 3.00933 10.5541 3.00933 10.6266 3.00963C10.6756 3.0099 10.7246 3.01017 10.7751 3.01044C10.8787 3.01089 10.9824 3.01119 11.086 3.01137C11.2442 3.01183 11.4024 3.01328 11.5606 3.01476C11.6614 3.01507 11.7622 3.01531 11.8629 3.01549C11.9101 3.01607 11.9573 3.01665 12.0059 3.01725C12.2569 3.01645 12.4432 3.00663 12.6573 2.85949C12.7387 2.72838 12.7387 2.72838 12.751 2.57824C12.6924 2.42657 12.6488 2.3625 12.5019 2.29115C12.3751 2.24983 12.2792 2.23824 12.1466 2.23798C12.1023 2.23769 12.058 2.23739 12.0124 2.23709C11.9651 2.23728 11.9179 2.23747 11.8692 2.23766C11.7956 2.23753 11.7956 2.23753 11.7205 2.23739C11.617 2.23733 11.5134 2.2375 11.4099 2.23789C11.2516 2.23839 11.0933 2.2379 10.935 2.2373C10.8343 2.23736 10.7335 2.23748 10.6328 2.23766C10.5619 2.23738 10.5619 2.23738 10.4896 2.23709C10.4232 2.23753 10.4232 2.23753 10.3554 2.23798C10.2973 2.23809 10.2973 2.23809 10.238 2.23821C10.0492 2.25827 9.92517 2.30491 9.80081 2.44933Z" fill=""></path>
+                                    <path d="M13.9457 10.5938C14.273 10.7888 14.5108 11.0711 14.6225 11.4375C14.6435 11.602 14.6454 11.7653 14.6465 11.931C14.6473 11.9773 14.6482 12.0237 14.649 12.0715C14.6516 12.2185 14.6531 12.3656 14.6547 12.5127C14.6563 12.6128 14.6579 12.713 14.6596 12.8131C14.6635 13.0577 14.6667 13.3023 14.6694 13.5469C14.7158 13.5314 14.7622 13.516 14.81 13.5C15.255 13.4647 15.6573 13.4512 16.0287 13.7344C16.1779 13.877 16.2896 14.0319 16.4037 14.2031C16.4037 14.2496 16.4037 14.296 16.4037 14.3438C16.4427 14.3287 16.4816 14.3137 16.5217 14.2982C16.8885 14.19 17.3434 14.183 17.6957 14.3438C17.914 14.4735 18.0977 14.6428 18.2319 14.8594C18.2639 14.9883 18.2639 14.9883 18.2787 15.0938C18.3177 15.0787 18.3566 15.0637 18.3967 15.0482C18.7635 14.94 19.2184 14.933 19.5707 15.0938C19.9006 15.2904 20.1304 15.5708 20.2475 15.9375C20.2666 16.0737 20.2672 16.2077 20.2664 16.3451C20.2668 16.3846 20.2671 16.424 20.2674 16.4647C20.2683 16.5945 20.2681 16.7243 20.2678 16.8541C20.268 16.9453 20.2683 17.0365 20.2686 17.1276C20.269 17.3187 20.2689 17.5098 20.2684 17.7009C20.2679 17.9437 20.2688 18.1864 20.2702 18.4291C20.271 18.6176 20.271 18.806 20.2708 18.9945C20.2707 19.0839 20.271 19.1732 20.2716 19.2626C20.2758 19.9996 20.188 20.6795 19.8871 21.3604C19.8712 21.3973 19.8552 21.4341 19.8388 21.4721C19.5988 22.0094 19.2659 22.4723 18.8881 22.9219C18.8643 22.9514 18.8405 22.981 18.816 23.0114C18.6659 23.1971 18.6659 23.1971 18.56 23.25C18.4817 23.2551 18.4032 23.2572 18.3247 23.2579C18.2749 23.2584 18.2251 23.2589 18.1738 23.2595C18.1189 23.2598 18.064 23.2602 18.0075 23.2606C17.9499 23.2611 17.8922 23.2616 17.8328 23.2622C17.6413 23.2638 17.4497 23.2651 17.2581 23.2661C17.2255 23.2663 17.1928 23.2665 17.1592 23.2667C16.851 23.2684 16.5427 23.2699 16.2345 23.2709C15.8411 23.2722 15.4477 23.2745 15.0543 23.2784C14.7773 23.281 14.5003 23.2824 14.2233 23.2828C14.0581 23.2831 13.893 23.2839 13.7278 23.2861C13.5429 23.2886 13.358 23.2884 13.1731 23.288C13.1192 23.2891 13.0653 23.2902 13.0097 23.2914C12.4749 23.2859 12.0788 23.0269 11.7016 22.6641C11.6783 22.6418 11.655 22.6194 11.631 22.5964C11.5653 22.5333 11.5001 22.4698 11.435 22.4063C11.4036 22.3784 11.3723 22.3504 11.34 22.3217C10.9122 21.9318 10.6793 21.3874 10.4944 20.8513C10.463 20.7633 10.4316 20.6753 10.4002 20.5872C10.3564 20.4637 10.3132 20.3399 10.27 20.2161C10.214 20.056 10.1572 19.8962 10.1005 19.7363C10.0776 19.6719 10.0548 19.6075 10.0319 19.5431C10.015 19.4953 10.015 19.4953 9.99769 19.4466C9.96361 19.3504 9.92963 19.2542 9.89567 19.1579C9.76028 18.7746 9.62155 18.3927 9.47869 18.0121C9.46207 17.9676 9.44545 17.9232 9.42832 17.8774C9.33607 17.6307 9.33607 17.6307 9.24261 17.3845C9.02268 16.8091 8.83751 16.3001 9.09124 15.7031C9.24909 15.41 9.51367 15.1413 9.83172 15.0224C10.2261 14.9371 10.6089 14.9563 10.9587 15.1634C11.3511 15.4386 11.5667 15.8278 11.8084 16.2329C11.8538 16.3076 11.9021 16.3804 11.9506 16.4531C11.9507 16.3914 11.9507 16.3296 11.9508 16.2659C11.9516 15.6824 11.9536 15.099 11.9568 14.5156C11.9584 14.2156 11.9596 13.9157 11.9598 13.6158C11.96 13.3261 11.9613 13.0365 11.9634 12.7468C11.964 12.6366 11.9642 12.5263 11.964 12.416C11.9638 12.261 11.965 12.1061 11.9666 11.9512C11.9662 11.9059 11.9658 11.8607 11.9654 11.8141C11.9715 11.4487 12.0738 11.1399 12.3251 10.8678C12.7561 10.4602 13.3985 10.3453 13.9457 10.5938Z" fill=""></path>
+                                    <path d="M11.7861 6.07028C12.0582 6.23466 12.2825 6.49186 12.375 6.79684C12.3858 6.95834 12.3858 6.95834 12.3838 7.13082C12.3835 7.18798 12.3832 7.24515 12.3829 7.30404C12.375 7.45309 12.375 7.45309 12.3281 7.59371C12.3611 7.60006 12.3941 7.6064 12.4281 7.61294C13.2791 7.79847 13.9971 8.27325 14.4844 8.99996C14.6866 9.35408 14.8424 9.72043 14.9062 10.125C14.5609 10.1545 14.3263 10.1209 14.0246 9.94644C13.6906 9.76486 13.1579 9.78259 12.7924 9.86617C12.491 9.95452 12.491 9.95452 12.2344 10.125C12.0903 10.1294 11.9472 10.1308 11.8031 10.1303C11.7352 10.1303 11.7352 10.1303 11.6659 10.1303C11.5155 10.1303 11.3651 10.1299 11.2147 10.1295C11.1107 10.1295 11.0067 10.1294 10.9027 10.1293C10.6285 10.1292 10.3542 10.1287 10.0799 10.1282C9.80031 10.1277 9.52069 10.1275 9.24106 10.1273C8.69196 10.1267 8.14285 10.1259 7.59375 10.125C7.60753 10.0585 7.62158 9.99217 7.63575 9.92582C7.64355 9.88886 7.65134 9.85189 7.65937 9.81381C7.70317 9.6414 7.77623 9.48861 7.85742 9.33102C7.88232 9.28239 7.88232 9.28239 7.90772 9.23277C8.28509 8.51704 8.86426 8.03882 9.60938 7.73434C9.79532 7.67698 9.98083 7.63045 10.1719 7.59371C10.1601 7.54522 10.1601 7.54522 10.1481 7.49575C10.0666 7.11965 10.0695 6.84955 10.251 6.5068C10.6346 6.04024 11.1915 5.80676 11.7861 6.07028Z" fill=""></path>
+                                    <path d="M7.36437 10.8698C7.40873 10.8698 7.45309 10.8698 7.4988 10.8698C7.6459 10.8698 7.79301 10.8702 7.94012 10.8706C8.04193 10.8707 8.14373 10.8707 8.24554 10.8708C8.51387 10.8709 8.7822 10.8714 9.05053 10.8719C9.32419 10.8724 9.59785 10.8726 9.87151 10.8729C10.4087 10.8734 10.946 10.8742 11.4832 10.8751C11.4734 10.9041 11.4637 10.9331 11.4536 10.9629C11.3363 11.3436 11.3173 11.7062 11.3104 12.1027C11.3088 12.1658 11.3072 12.229 11.3055 12.2921C11.3017 12.4448 11.2984 12.5974 11.2957 12.7501C10.8568 12.7545 10.418 12.7578 9.9791 12.7599C9.77527 12.7608 9.57146 12.7622 9.36764 12.7643C9.17069 12.7663 8.97376 12.7674 8.77679 12.7679C8.70191 12.7683 8.62703 12.7689 8.55216 12.77C8.15367 12.7752 7.80222 12.7794 7.45196 12.5626C7.42151 12.5449 7.39105 12.5272 7.35968 12.5089C7.0765 12.3374 6.90914 12.0617 6.78106 11.7628C6.70342 11.4311 6.67302 11.2297 6.84258 10.922C7.00322 10.8417 7.18763 10.8691 7.36437 10.8698Z" fill=""></path>
+                                    <path d="M15.1406 10.8748C15.207 10.8697 15.2734 10.866 15.3398 10.863C15.3768 10.8609 15.4138 10.8587 15.4519 10.8564C15.6065 10.882 15.6576 10.9376 15.75 11.0623C15.8181 11.4081 15.755 11.752 15.5625 12.0466C15.5016 12.1107 15.4394 12.1736 15.375 12.2341C15.3699 12.1792 15.3647 12.1243 15.3594 12.0677C15.3189 11.6583 15.2704 11.2675 15.1406 10.8748Z" fill=""></path>
+                                </svg>
+                            </div>
+                        </li>
+                         
+                        <li class="nav-item flex-auto my-auto">
+                            <div class="d-flex nav-web noty-sdw p-1">
+                                <span class="material-icons cp">language</span>
+                            </div>
+                        </li>
+
+                        <li class="nav-item flex-auto my-auto">
+                            <div class="d-flex nav-notification noty-sdw p-1">
+                                <span class="material-icons cp">notifications</span>
+                            </div>
+                        </li>
+
+                        <li class="nav-item flex-auto my-auto">
+                            <div class="d-flex nav-wifi noty-sdw cp wifi_on p-1">
+                                <span id="wifiOn" class="material-icons-outlined wifi_on">wifi</span>
+                                <span id="wifiOff" class="material-icons-outlined wifi_off">wifi_off</span>
+                                <span id="wifiGone" class="material-icons-outlined wifi_gone">signal_wifi_bad</span>
+                            </div>
+                        </li>
+                        
+                        <li class="nav-item dropdown my-auto flex-auto">
+                            <div class="nav-link pl-0 py-0 dropdown-toggle cp" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <img src="./assets/images/avtar.png" alt="" width="35">
+                            </div>
+                            <div class="dropdown-menu profile-dropdown-menu dropdown-menu-right">
+                                <div class="dropdown-item one-page-link py-2 d-flex align-items-center">
+                                    <div class="row">
+                                        <div class="col-auto px-0">
+                                            <img src="./assets/images/avtar.png" alt="" width="45">
+                                        </div>
+                                        <div class="col">
+                                            <div class="user_name text-ellipsis"></div>
+                                            <div class="user_email mt-2 text-ellipsis"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-item one-page-link py-3 d-flex align-items-center upi-qrc-btn" onclick="openUPIQRCode();" style="display: none;">
+                                    <span class="material-icons-round mr-2">qr_code</span> Show UPI QR Code
+                                </div>
+                                <div class="dropdown-item one-page-link py-3 d-flex align-items-center" onclick="openPrinterSettingModel();">
+                                    <span class="material-icons-round mr-2">print</span> Printer Settings
+                                </div>
+                                <div id="day-end-container">
+                                    <!-- <button onclick="checkDayEnd()" class="btn primary_btn de-btn w-100 j">
+                                        <svg width="20" class="mr-2" height="20" viewBox="0 0 51 53" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M27.6112 30.2578V33.3539H23.3892V30.2578C23.3892 29.6979 23.6116 29.1609 24.0075 28.7651C24.4034 28.3692 24.9403 28.1468 25.5002 28.1468C26.0601 28.1468 26.597 28.3692 26.9929 28.7651C27.3888 29.1609 27.6112 29.6979 27.6112 30.2578ZM50.8323 21.9545V44.3311C50.9959 45.4781 50.8903 46.6475 50.5238 47.7466C50.1574 48.8457 49.54 49.8444 48.7208 50.6637C47.9015 51.483 46.9028 52.1003 45.8037 52.4667C44.7046 52.8332 43.5352 52.9388 42.3882 52.7752H8.61213C7.46513 52.9388 6.29579 52.8332 5.19667 52.4667C4.09755 52.1003 3.09883 51.483 2.27957 50.6637C1.46031 49.8444 0.843005 48.8457 0.476524 47.7466C0.110044 46.6475 0.00444916 45.4781 0.1681 44.3311V21.9545C0.1681 21.8436 0.189941 21.7338 0.232376 21.6313C0.274811 21.5289 0.337009 21.4358 0.415419 21.3574C0.493829 21.279 0.586916 21.2168 0.689363 21.1743C0.791811 21.1319 0.901613 21.1101 1.0125 21.1101H49.9879C50.0987 21.1101 50.2085 21.1319 50.311 21.1743C50.4134 21.2168 50.5065 21.279 50.5849 21.3574C50.6633 21.4358 50.7255 21.5289 50.768 21.6313C50.8104 21.7338 50.8323 21.8436 50.8323 21.9545ZM33.9442 37.1537C34.0492 36.4105 33.8971 35.6537 33.5132 35.0087C33.1293 34.3638 32.5366 33.8693 31.8332 33.6072V30.2578C31.8332 28.5781 31.166 26.9673 29.9783 25.7796C28.7906 24.592 27.1798 23.9247 25.5002 23.9247C23.8206 23.9247 22.2097 24.592 21.0221 25.7796C19.8344 26.9673 19.1672 28.5781 19.1672 30.2578V33.6072C18.4664 33.8688 17.8757 34.3611 17.492 35.0031C17.1083 35.6451 16.9546 36.3986 17.0562 37.1396V43.0505C16.9823 43.5667 17.0296 44.093 17.1944 44.5877C17.3593 45.0824 17.6371 45.5319 18.0058 45.9006C18.3745 46.2694 18.824 46.5471 19.3188 46.712C19.8135 46.8768 20.3398 46.9242 20.856 46.8503H30.1444C30.6606 46.9242 31.1869 46.8768 31.6816 46.712C32.1763 46.5471 32.6259 46.2694 32.9946 45.9006C33.3633 45.5319 33.6411 45.0824 33.8059 44.5877C33.9707 44.093 34.0181 43.5667 33.9442 43.0505V37.1537ZM42.3882 6.33302H38.8699V2.11101C38.8699 1.55113 38.6475 1.01419 38.2516 0.618299C37.8557 0.222409 37.3188 0 36.7589 0C36.199 0 35.6621 0.222409 35.2662 0.618299C34.8703 1.01419 34.6479 1.55113 34.6479 2.11101V6.33302H16.3525V2.11101C16.3525 1.55113 16.1301 1.01419 15.7342 0.618299C15.3383 0.222409 14.8013 0 14.2415 0C13.6816 0 13.1447 0.222409 12.7488 0.618299C12.3529 1.01419 12.1305 1.55113 12.1305 2.11101V6.33302H8.61213C7.46513 6.16937 6.29579 6.27496 5.19667 6.64145C4.09755 7.00793 3.09883 7.62523 2.27957 8.44449C1.46031 9.26375 0.843005 10.2625 0.476524 11.3616C0.110044 12.4607 0.00444916 13.6301 0.1681 14.777V16.0436C0.1681 16.2676 0.257063 16.4824 0.415419 16.6407C0.573776 16.7991 0.788553 16.8881 1.0125 16.8881H49.9879C50.2118 16.8881 50.4266 16.7991 50.5849 16.6407C50.7433 16.4824 50.8323 16.2676 50.8323 16.0436V14.777C50.9959 13.6301 50.8903 12.4607 50.5238 11.3616C50.1574 10.2625 49.54 9.26375 48.7208 8.44449C47.9015 7.62523 46.9028 7.00793 45.8037 6.64145C44.7046 6.27496 43.5352 6.16937 42.3882 6.33302Z" fill=""></path>
+                                        </svg>
+                                        &nbsp;Day End 
+                                    </button> -->
+                                </div>
+                                <!-- <a class="dropdown-item one-page-link py-3 d-flex align-items-center" href="https://lite.eresto.app/resto/user_profile">
+                                    <span class="material-icons-round mr-2">account_circle</span> My Profile</a>
+                                <a class="dropdown-item one-page-link py-3 d-flex align-items-center" href="https://lite.eresto.app/resto/user_profile">
+                                    <span class="material-icons-round mr-2">lock</span> Change Password</a> -->
+                                <div class="dropdown-divider"></div>
+                                <div class="dropdown-item py-3 d-flex align-items-center cp" id="logoutBtn">
+                                    <span class="material-icons-round mr-2">logout</span> Logout
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>      
+            </header>
+            
+            <!-- Page Content -->
+            <div id="app-content-wrapper">    
+                                
+                <!-- Main Content -->
+                <main class="flex-grow-1" id="main-content"></main>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="updateAppModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header headline_5 neutral_700">
+                    <h5 class="modal-title">Eresto Edge Update</h5>
+                    <button type="button" class="close later-update" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-12 mb-2">
+                            <p class="headline_5 mb-2 fw700 text-center">Time to Update!</p>
+                            <p class="body_1 neutral_500 text-center">We’ve made Eresto Edge faster, smarter, and more reliable. Install the latest update now to experience improved performance and stability.</p>
+                        </div>
+                        <div class="col-12">
+                            <div class="changelog-box">
+                                <ul class="changelog">
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <input type="hidden" id="updateAppUrl" value="">
+                    <button type="button" class="btn outline_btn w-50 later-update" data-dismiss="modal">Later</button>
+                    <button id="updateApp" type="button" class="btn primary_btn w-50">Update Now</button>
+                    <button id="closeAppUpdate" type="button" class="btn primary_btn w-50">Update Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Invalid App Version Alert -->
+    <div class="modal" id="invalidAppAlert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round primary_500 m-auto icon_font_56 text-danger">
+                                dangerous
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_5 neutral_700 text-center mb-1">Invalid App Version detected</p>
+                            <p class="body_2 neutral_500 text-center invalid-msg">We are encountering an invalid app version error. Kindly contact Eresto Support for assistance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn outline_btn w-100" data-dismiss="modal" onClick="closeApp();">Close Application</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Internet Gone Alert -->
+
+    <div class="modal modal-filter fade" id="cust_order_modal" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" style="width: 410px">
+            <div class="modal-content">
+                <div class="modal-header headline_5 neutral_700 no-gutters d-flex align-items-center">
+                    <div class="col">
+                    <h5 class="modal-title">Customer Orders <span id="custOrderCount"></span></h5>
+                    </div>
+                    <div class="col-auto">
+                        <div class="cust-order-filter">
+                            <span id="filterToggle" class="material-icons filtter-icon cp">filter_alt</span>
+                            <div id="filterPopover" class="filter-popover" style="display: none;">
+                                <div class="filter-header">Filter By</div>
+                                <div class="filter-container">
+                                    <div class="row mb-2">
+                                        <div class="col-5">
+                                            <label class="subtitle_2" for="duration">Time</label>
+                                        </div>
+                                        <div class="col-7">
+                                            <div class="input-group">
+                                                <div class="input_box_x">
+                                                    <input class="form-control input_box_custom only-numeric" type="text" id="order_mnt" Value="90" placeholder="30"> 
+                                                    <span style="padding: 2px 8px;"> Min </span>
+                                                </div>                                           
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-5">
+                                            <label class="subtitle_2" for="table">Section</label>
+                                        </div>
+                                        <div class="col-7">
+                                            <div class="input-group">
+                                                <select class="form-control input_box_custom" id="cust_section">
+                                                    <option value="0">All Section</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="filter-actions">
+
+                                    <button class="btn primary_outline_btn close-filter">Cancel</button>
+                                    <button class="btn primary_btn apply-filter">Apply Filter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div id="no-cust-order">
+                        <div class="d-flex flex-column align-items-center justify-items-center" style="padding-top: calc(50vh - 140px)">
+                            <i class="material-icons material-xlarge color-bgray" style="font-size: 48px">list_alt</i>
+                            <p class="color-bgray body_1_b text-center neutral_700 mb-1">No Customer Orders in the last <span id="lastCustOrderMin"></span></p>
+                            <p class="color-bgray body_2 text-center">Once customers place orders, you'll see<br/>them listed here.</p>
+                        </div>
+                    </div>  
+                    <div id="customer_order_screen" class="row">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn " data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn primary_btn" onclick="add_to_order()">Add Order</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--  Modal Place Order -->
+    <div class="modal " id="place_order_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-md modal-dialog-centered" role="document">
+            <div class="modal-content modal_max">
+                <div class="modal-header headline_5 neutral_700">
+                    <h5 class="modal-title">Place Order</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body ">
+                    <div class="row">
+                        <div id="onl-place-order-container" class="col-12 mt-3 scrolling_online_filter">
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal del-modal" id="cnfm_del_onl_order_modal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document" style="width: 378px;">
+            <div class="modal-content">
+                <div class="modal-body pb-0 pt-2">
+                    <div class="row">
+                        <div class="col-12 d-flex mb-1 mt-2">
+                            <span class="material-icons icon-del m-auto">
+                                delete_forever
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <input type="hidden" name="del_pre_onl_id" id="del_pre_onl_id" value="0">
+                            <p class="fs18 fw600 ng800 text-center ls015 mb-1">Delete Online Order?</p>
+                            <p class="fs16 fw500 text-center ls015 ng600">Are you sure you want to delete this online order? This action cannot be undone.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn outline_btn py-2 w-100" data-dismiss="modal">No</button>
+                    <button type="button" class="btn primary_btn py-2 w-100" data-dismiss="modal" onclick="del_onl_order();">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Internet Gone Alert -->
+    <div class="modal" id="internet_gone_alert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button> -->
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round primary_500 m-auto icon_font_56">
+                                wifi_off
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_5 neutral_700 text-center mb-1"> No Internet Connection</p>
+                            <p class="body_2 neutral_500 text-center">Please check your internet connection.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn outline_btn w-100" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Internet Gone Alert -->
+
+    <!-- Internet Available Alert -->
+    <div class="modal" id="internet_available_alert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button> -->
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round m-auto icon_font_56 text-success">
+                                wifi
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_5 neutral_700 text-center mb-1">Internet is Available</p>
+                            <p class="body_2 neutral_500 text-center">Are You Sure?</p>
+                            <p class="body_2 neutral_500 text-center">Do you want to sync your offline Invoices?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn w-50" data-dismiss="modal">Cancel</button>
+                    <button id="syncInvoice" type="button" class="btn primary_btn w-50" onclick="syncInvoice()">Yes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Internet Available Alert -->
+
+    <!-- Offline Mode Alert -->
+    <div class="modal" id="offlineModeAlert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round ng500 m-auto icon_font_56">
+                                wifi_off
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_6 ng800 text-center pb-1">Confirm Offline Mode</p>
+                            <p class="subtitle_1 ng600 text-center pb-1">You are about to switch to Offline Mode.</p>
+                            <p class="subtitle_1 ng600 text-center">Are you sure you want to continue?</p>
+                        </div>
+                        <div class="col-12 mt-3">
+                            <div class="alert alert-warning es-warning mb-0" role="alert">
+                                <strong>Impact on operations :</strong><br>
+                                <ul>
+                                    <li>Order will be stored locally.</li>
+                                    <li>Payments processing may be limited.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn w-50" data-dismiss="modal">Cancel</button>
+                    <button id="syncInvoice" type="button" class="btn primary_btn w-50"  data-dismiss="modal" onclick="setOfflineMode()">Go Offline</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Offline Mode Alert -->
+
+    <!-- Logout Confirmation Alert -->
+    <div class="modal" id="logoutConfirmModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header headline_5 neutral_700">
+                    <h5 class="modal-title">Logout Confirmation</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row lo-msg running-lo-msg">
+                        <div class="col-12 my-3">
+                            <h3 class="headline_1 fg700 primary_500 text-center mb-1" style="font-size: 32px;">Oops!</h3>
+                            <p class="subtitle_1 ng500 text-center">There are some running Invoices and pending Collection. <br/>Please Complete and sync them Before logging out.</p>
+                        </div>
+                    </div>
+                    <div class="row lo-msg sync-lo-msg">
+                        <div class="col-12 my-3">
+                            <p class="subtitle_1 primary_500 text-center">You have invoices that need to be synced. Please sync them before logging out.</p>
+                        </div>
+                    </div>
+                    <div class="row lo-msg offline-lo-msg">
+                        <div class="col-12 my-3">
+                            <p class="subtitle_1 primary_500 text-center">You are currently offline. Logging out will result in data loss. Are you sure you want to proceed?</p>
+                        </div>
+                    </div>
+                    <div class="row lo-msg normal-lo-msg">
+                        <div class="col-12 my-3 d-flex align-items-center justify-content-center">
+                            <div class="cap-rnd red-box mr-2">
+                                    <span class="material-icons primary_500">logout</span>
+                                </div>
+                            <p class="subtitle_1 ng700 text-center">Are you sure you want to logout?</p>
+                        </div>
+                    </div>
+                    <div class="row lo-msg running-lo-msg">
+                        <div class="col-6 h-100 pr-2">
+                            <div class="pen-inv-box">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <span class="material-icons">
+                                        <img src="./assets/images/dine_in.svg" alt="Pending Invoices">
+                                    </span>
+                                    <span class="runing_tables headline_6 ng700">0</span>
+                                </div>
+                                <div class="mt-2">
+                                    <p class="subtitle_1 ng500">Running Tables</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="pen-inv-box h-100 pl-2">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <span class="material-icons">
+                                        <img src="./assets/images/pen_inv.svg" alt="Pending Invoices">
+                                    </span>
+                                    <span class="pen_collection_inv headline_6 ng700">0</span>
+                                </div>
+                                <div class="mt-2">
+                                    <p class="subtitle_1 ng500">Pending Collection Inv.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn w-50" data-dismiss="modal">Cancel</button>
+                    <button id="syncInvoice" type="button" class="btn primary_btn w-50"  data-dismiss="modal" onclick="logoutBtn()">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Logout Confirmation Alert -->
+        
+    <!-- Socket Start Time Error Alert -->
+    <div class="modal" id="socketErrorAlert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round ng500 m-auto icon_font_56">
+                                link_off
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_6 ng800 text-center pb-1">Can not Connect Captain</p>
+                            <p class="subtitle_1 ng600 text-center pb-1">We're unable to connect to Captain at the moment.</p>
+                            <p class="subtitle_1 ng600 text-center">Please contact Eresto Support and share Error Code #041.</p>
+                        </div>
+                        <div class="col-12 mt-3">
+                            <div class="alert alert-warning es-warning mb-0" role="alert">
+                                <strong>Impact on operations :</strong><br>
+                                <ul>
+                                    <li>Captains won’t be able to place orders from the Captain App.</li>
+                                    <li>The Biller will need to key in orders directly from the Eresto Edge Console.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn w-50" data-dismiss="modal">Cancel</button>
+                    <button id="syncInvoice" type="button" class="btn primary_btn w-50"  data-dismiss="modal" onclick="retrySocket()">Retry</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Socket Start Time Error Alert -->
+
+    <!-- Incomplete Setup Alert -->
+    <div class="modal" id="incompleteSetupAlert" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <div class="row">
+                        <div class="col-12 d-flex mb-2 mt-2">
+                            <span class="material-icons-round text-warning m-auto icon_font_56">
+                                warning
+                            </span>
+                        </div>
+                        <div class="col-12">
+                            <p class="headline_6 ng800 text-center pb-1">Setup Incomplete</p>
+                            <p class="subtitle_1 ng600 text-justify pb-1">Some required setup is missing. Please log in to Eresto POS and complete the following before using Eresto POS:</p>
+                        </div>
+                        <div class="col-12 mt-3">
+                            <div class="subtitle_1 ng600 mb-0" role="alert">
+                                <div class="pb-1"><strong class="neutral_800">Required Items:</strong></div>
+                                <div id="requiredItems">
+
+                                </div>
+                            </div>
+                            <div class="subtitle_1 ng600 py-2"><strong class="neutral_800">Impact on operations: </strong>Orders and billing cannot start until setup is complete in Eresto POS.<br></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn outline_btn w-50" data-dismiss="modal"  onclick="logoutBtn()">Logout</button>
+                    <button id="syncInvoice" type="button" class="btn primary_btn go-eresto-plus w-50" >Go to Eresto Plus</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Incomplete Setup Alert -->
+
+    <!-- Pending Invoices Modal-->
+    <div class="modal" id="pendingInvoicesAlertModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xs modal-dialog-centered" role="document" style="width: 441px;">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-12 my-3 mx-auto">
+                            <h5 class="headline_6 fw700 ng700 pb-1 text-center">Last Synced Miss</h5>
+                            <p class="subtitle_1 ng500 text-center">Your device wasn’t last synced. You have <br/>some Pending orders and Pending Invoices, <br/>you want to restore or delete them?</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-6 h-100 pr-2">
+                            <div class="pen-inv-box">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <span class="material-icons">
+                                        <img src="./assets/images/dine_in.svg" alt="Pending Invoices">
+                                    </span>
+                                    <span class="pen-order-num headline_6 ng700">
+                                        19
+                                    </span>
+                                </div>
+                                <div class="mt-2">
+                                    <p class="subtitle_1 ng500">Running Tables</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="pen-inv-box h-100 pl-2">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <span class="material-icons">
+                                        <img src="./assets/images/pen_inv.svg" alt="Pending Invoices">
+                                    </span>
+                                    <span class="pen-inv-num headline_6 ng700">
+                                        5
+                                    </span>
+                                </div>
+                                <div class="mt-2">
+                                    <p class="subtitle_1 ng500">Pending Collection Inv.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" id="decline-last-sync" class="btn outline_btn w-50">Decline</button>
+                    <button type="button" id="restore-last-sync" class="btn primary_btn w-50">Restore</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Close Pending Invoices Modal-->
+
+    <!-- UPI QR Code Viewer-->
+    <div class="modal" id="UPIQRCModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-sm modal-dialog-centered" role="document" style="max-width: 350px;">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="card border-0 h-100">
+                        <div class="card-body text-center d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="mb-0 primary_500">Scan to Pay</h4>
+                            <p class="text-muted my-2">Pay Securely using your preferred UPI app</p>
+                            <img id="upiQrcImg" src="" class="qr-img" alt="UPI QR Code" style="border: 1px solid #ccc;border-radius: 5px;padding: 0.5rem;">
+                            <p id="qrCodeErrorMessage" class="text-danger mt-3" style="display: none;">UPI QR Code is not available.</p>
+                            <div class="py-2 px-4 d-inline-block mb-2">
+                                <span class="text-muted body_2">Supported on all UPI Apps</span>
+                            </div>
+                            <img class="w-100" src="./assets/images/all_upi_apps.png" alt="Supported on all UPI Apps"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn primary_btn w-100" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- CLOSE UPI QR Code Viewer-->
+    
+    <!-- modal loding -->
+    <div class="modal fade" id="pleaseWaitDialog" tabindex="-1" role="dialog" aria-labelledby="pleaseWaitDialogTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="background: transparent; border: none;">
+                <div class="modal-body text-center">
+                    <div class="row align-items-center">
+                        <div class="col-5">
+                            &nbsp;
+                        </div>
+                        <div class="col-2 d-flex align-items-center flex-column">
+                            <img src="./assets/images/loading.gif" style="width:88px; height:88px; border-radius: 50px;" class="img-responsive loading-images">
+                            <p class="text-center loading-title white_color mt-2 subtitle_1_lg"> Loading...</p>
+                        </div>
+                        <div class="col-5">&nbsp;</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal loding -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.3/dist/jquery.validate.min.js"></script>
+    <script type="module" src="./src/js/navigation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="https://lite.eresto.app/assets/v2/bootstrap/sweetalert2@11.js"></script>
+<!--     <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.12.0/sweetalert2.min.js"></script>--> 
+    <script src="https://cdn.datatables.net/1.10.20/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.20/js/dataTables.bootstrap4.min.js"></script>
+    <script src="https://cdn.datatables.net/responsive/2.2.3/js/dataTables.responsive.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/plugin/relativeTime.js"></script>
+    <script type="module" src="./src/js/common.js"></script>
+    <script type="module" src="./src/js/main.js"></script>
+</body>
+</html>

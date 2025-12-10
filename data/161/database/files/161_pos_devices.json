@@ -1,0 +1,37 @@
+[
+  {
+    "def_inv_tmpl_id": 3,
+    "en": 1,
+    "id": 1,
+    "pos_device_id": "9187577F-DDBE-8726-E736-B8AEEDEA9545",
+    "pos_name": "KETAP HP PC"
+  },
+  {
+    "def_inv_tmpl_id": 5,
+    "en": 0,
+    "id": 2,
+    "pos_device_id": "39444335-3533-4C42-5154-544C35334435",
+    "pos_name": "Anuraag-PC"
+  },
+  {
+    "def_inv_tmpl_id": 6,
+    "en": 1,
+    "id": 3,
+    "pos_device_id": "8D86960B-4AFC-6744-859D-B26B6E71DF07",
+    "pos_name": "CHIRAG LPTP"
+  },
+  {
+    "def_inv_tmpl_id": 7,
+    "en": 1,
+    "id": 4,
+    "pos_device_id": "2FE5314C-25B2-11B2-A85C-DCAD97FA5DB2",
+    "pos_name": "Kapil laptop"
+  },
+  {
+    "def_inv_tmpl_id": 8,
+    "en": 1,
+    "id": 5,
+    "pos_device_id": "35444335-3433-5333-3034-4CCF7CBB9A51",
+    "pos_name": "HP-VICTUS-ANURAAG"
+  }
+]
